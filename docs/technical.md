@@ -158,6 +158,8 @@ Comparison notes appear next to affected changes. RIVM maps come from separate a
 
 ## District rendering and storytelling
 
+**Author credit (2026-12-27).** The home footer keeps the linked author name in both languages. The author meta tag contains the name alone. The home story, city map, presentation and air story show no author overlay or LinkedIn address. Data and basemap attribution stays in place.
+
 `js/views/city/map.js` coordinates the main renderer, overview inset, ranking list and district card. It offers indicators with results for at least 60% of districts in at least one period, excluding completeness. Hover and selection move between the linked views. The SVG district outline provides a loading preview.
 
 - **Simulation** uses `js/ui/engines/twin-engine.js` with three.js 0.186.1. It streams building files by district and draws roads, animated traffic, water, vegetation, sky and lighting. Day, golden hour, night and a continuous cycle change the scene. Moving vehicles, windows, trees and lighting are visual effects. The building extraction uses a fallback height when tile data lacks one.

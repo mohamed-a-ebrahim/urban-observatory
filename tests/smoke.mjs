@@ -151,6 +151,19 @@ const OTHER_LANGUAGE = (re) => `(() => {
   return out;
 })()`;
 
+async function checkScene(p, selector, attribution) {
+  return p.evaluate(`(() => {
+    const scene = document.querySelector("${selector}");
+    const credit = document.querySelector("${attribution}");
+    const name = "Mohamed Abdelrahman Ebrahim";
+    if (document.querySelector('meta[name="author"]')?.content !== name) return "incorrect author metadata";
+    if (scene.textContent.includes(name) || scene.querySelector('.stage-credit, #maker, a[href*="linkedin.com"]')) return "author on the scene";
+    if (document.body.innerText.toLowerCase().includes("linkedin.com")) return "visible LinkedIn address";
+    if (!credit?.checkVisibility() || !credit.textContent.includes("OpenStreetMap") || !credit.textContent.includes("OpenMapTiles")) return "missing map attribution";
+    if (credit.id === "credit" && !credit.textContent.includes("RIVM")) return "missing air data attribution";
+  })()`);
+}
+
 /* ---------- the checks ----------
    The pages share one browser profile, so a language choice carries over: every check that
    reads Arabic text pins ?lang=ar (the first runs before any choice exists). */
@@ -204,15 +217,31 @@ const CHECKS = [
       if (!/^text\/plain/.test(r.type) || !r.text.includes(line)) return `${file} is not readable text (${r.type})`;
     }
   }],
-  ["the maker's mark stands at the foot of the scene, on the home story and on the map", "/?lang=ar#/", async (p) => {
-    for (const hash of ["#/", "#/city/amsterdam/map"]) {
-      await p.evaluate(`location.hash = "${hash}"`);
-      if (!(await p.waitFor(`document.querySelector(${hash === "#/" ? '".story-stage .stage-credit"' : '".map-tab .stage-credit"'}) && location.hash === "${hash}"`))) return `no mark on ${hash}`;
-      const low = await p.evaluate(`(() => { const m = document.querySelector(".stage-credit"), s = m.closest(".map-stage").getBoundingClientRect(), r = m.getBoundingClientRect();
-        return m.checkVisibility() && m.textContent === "Mohamed Abdelrahman Ebrahim · linkedin.com/in/mohamedgis" && r.bottom <= s.bottom && s.bottom - r.top < 60; })()`);
-      if (!low) return `the mark is not at the foot of the stage on ${hash}`;
-    }
-  }],
+  ...["en", "ar"].flatMap((lang) => [
+    [`the author link stays in the footer, off the home, map and presentation scenes (${lang})`, `/?lang=${lang}#/`, async (p) => {
+      if (!(await p.waitFor('document.querySelector(".story-stage .map-stage")'))) return "no home scene";
+      const footer = await p.evaluate(`(() => {
+        const a = document.querySelector(".footer-base a.creator-link.ext");
+        return a?.checkVisibility() && a.href === "https://www.linkedin.com/in/mohamedgis/" && a.textContent.trim();
+      })()`);
+      const expected = lang === "en" ? "Built by Mohamed Abdelrahman Ebrahim" : "صُمم وطُوّر بواسطة Mohamed Abdelrahman Ebrahim";
+      if (footer !== expected) return `unexpected author link in footer: ${footer}`;
+      for (const [hash, selector, attribution] of [
+        ["#/", ".story-stage .map-stage", ".stage-osm"],
+        ["#/city/amsterdam/map", ".map-stage:not(.is-present)", ".map-foot"],
+        ["#/present/amsterdam", ".present .map-stage", ".stage-osm"],
+      ]) {
+        await p.evaluate(`location.hash = "${hash}"`);
+        if (!(await p.waitFor(`document.querySelector("${selector}")`))) return `no scene on ${hash}`;
+        const issue = await checkScene(p, selector, attribution);
+        if (issue) return `${hash}: ${issue}`;
+      }
+    }],
+    [`the air story keeps its data credit without an author overlay (${lang})`, `/stories/air/?lang=${lang}&t=5`, async (p) => {
+      if (!(await p.waitFor('document.querySelector("#loading.done")', LIVE_TIMEOUT))) return "air story failed to load";
+      return checkScene(p, "body", "#credit");
+    }],
+  ]),
   ...[
     ["en", "The Observatory's own formula, not an official method", "Official UN methodology", "Westpoort", "It also covers the Observatory's own indicators, the ones whose codes begin with OBS-, with their names, definitions and formulas", "A proxy measure, not the official method", "Official methodology", "An independent project · more experiments at GeoVya Lab"],
     ["ar", "معادلة المرصد، وليست منهجية رسمية", "منهجية رسمية (الأمم المتحدة)", "أمستردام", "بأسمائها وتعريفاتها ومعادلاتها", "قياس بديل، وليس المنهجية الرسمية", "المنهجية الرسمية", "مشروع مستقل · تجارب أخرى في GeoVya Lab"],

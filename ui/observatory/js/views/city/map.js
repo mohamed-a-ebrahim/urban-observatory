@@ -35,8 +35,6 @@ const GLOBE_SEEN = new Set(); // cities whose globe fly-in (map engine) already 
 /* per-capita indicators: a tiny population makes the ratio unstable — flagged, never hidden */
 const PER_CAPITA_UNITS = new Set(["sqm_per_person", "per_100k_people", "percent"]);
 const LOW_BASE_POP = 5000;
-const CREDIT_URL = "https://www.linkedin.com/in/mohamedgis/";
-const CREDIT_TEXT = "Mohamed Abdelrahman Ebrahim · linkedin.com/in/mohamedgis";
 const POP_VAR = "VAR_POP_TOTAL";
 /* the real-city layer each indicator brings onto the model (see ui/engines/lenses.js) */
 const LENS_BY_INDICATOR = {
@@ -194,13 +192,11 @@ export function mapTab(c, summary, varsMap, query = {}, opts = {}) {
   const blueprint = h("div", { class: "map-blueprint" });
   const loading = h("div", { class: "map-loading" }, blueprint, h("div", { class: "boot-mark" }), h("span", {}, t("map_loading")));
   loadAreas(geo.areas_url).then((fc) => { if (S.alive) blueprint.replaceChildren(blueprintSvg(fc)); }).catch(() => {});
-  // the maker's mark on the stage itself: every view, every screen recording carries it
-  const credit = h("a", { class: "stage-credit", href: CREDIT_URL, target: "_blank", rel: "noopener", dir: "ltr" }, CREDIT_TEXT);
   // the city is drawn from OpenStreetMap: where the foot that says so is hidden (the story, the
   // presentation, full screen) the credit stands on the stage
   const mapCredit = h("a", { class: "stage-osm", href: "https://www.openstreetmap.org/copyright", target: "_blank", rel: "noopener" },
     t("src_x_osm"), " · ", h("bdi", {}, "OpenMapTiles"));
-  const stage = h("div", { class: `map-stage${dark ? " is-dark" : ""}${present ? " is-present" : ""}${story ? " is-story" : ""}` }, canvas, ui, loading, credit, mapCredit);
+  const stage = h("div", { class: `map-stage${dark ? " is-dark" : ""}${present ? " is-present" : ""}${story ? " is-story" : ""}` }, canvas, ui, loading, mapCredit);
   const tooltip = h("div", { class: "map-tip", hidden: true });
   const headline = h("div", { class: "map-headline" });
   const indPanel = h("div", { class: "map-panel map-ind glass" });
