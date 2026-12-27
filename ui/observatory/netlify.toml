@@ -1,0 +1,61 @@
+[build]
+  publish = "."
+
+# The catalog ships pre-gzipped (data/catalog.bin) and is decompressed in the
+# browser via DecompressionStream. Serve it as a raw binary so Netlify does not
+# add its own Content-Encoding (which would make the in-browser decode fail).
+[[headers]]
+  for = "/data/catalog.bin"
+  [headers.values]
+    Content-Type = "application/octet-stream"
+
+# MapLibre ships as ES modules (.mjs) incl. a module worker — serve them as
+# JavaScript regardless of the host's default MIME table.
+[[headers]]
+  for = "/vendor/maplibre-gl/maplibre-gl.mjs"
+  [headers.values]
+    Content-Type = "text/javascript; charset=utf-8"
+[[headers]]
+  for = "/vendor/maplibre-gl/maplibre-gl-shared.mjs"
+  [headers.values]
+    Content-Type = "text/javascript; charset=utf-8"
+[[headers]]
+  for = "/vendor/maplibre-gl/maplibre-gl-worker.mjs"
+  [headers.values]
+    Content-Type = "text/javascript; charset=utf-8"
+
+# The license, the notices and the source list open as readable text, Arabic names included.
+[[headers]]
+  for = "/LICENSE.txt"
+  [headers.values]
+    Content-Type = "text/plain; charset=utf-8"
+[[headers]]
+  for = "/THIRD-PARTY-NOTICES.txt"
+  [headers.values]
+    Content-Type = "text/plain; charset=utf-8"
+[[headers]]
+  for = "/data/SOURCES.txt"
+  [headers.values]
+    Content-Type = "text/plain; charset=utf-8"
+[[headers]]
+  for = "/vendor/three/LICENSE"
+  [headers.values]
+    Content-Type = "text/plain; charset=utf-8"
+
+# Repeat visits: the heavy files that rarely change (the 3D city's layers, the basemap, the
+# vendored libraries, the stage photos) are served from the browser's cache for an hour and
+# refreshed quietly in the background for a day after that — no round trip per file on
+# return. The app's own code and the workspace data keep the default (always revalidated),
+# so a new deploy shows at once.
+[[headers]]
+  for = "/data/cities/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600, stale-while-revalidate=86400"
+[[headers]]
+  for = "/vendor/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600, stale-while-revalidate=86400"
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600, stale-while-revalidate=86400"

@@ -1,0 +1,256 @@
+Sources of the Amsterdam data
+Urban Observatory, https://obs.autos
+
+Where the numbers and map layers in this folder come from, under which
+license, and which values the Urban Observatory computed. Licenses checked on
+the providers' pages on 2026-12-26. The site's MIT license does not cover this
+data. The same list, in Arabic and English:
+https://obs.autos/?lang=en#/sources
+
+------------------------------------------------------------------------------
+Inputs
+------------------------------------------------------------------------------
+
+Population, 2021–2025
+  Provider      Onderzoek en Statistiek (O&S), Gemeente Amsterdam
+  Dataset       Basisbestand Gebieden Amsterdam (BBGA)
+  Code          BEVTOTAAL
+  Address       https://api.data.amsterdam.nl/v1/bbga/kerncijfers/?indicatorDefinitieId=BEVTOTAAL
+  Page          https://onderzoek.amsterdam.nl/dataset/basisbestand-gebieden-amsterdam-bbga
+  Retrieved     not recorded
+  Compared      with the provider on 2026-12-26: 125 of 125 values identical
+  License       CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+  Confirmed at  https://onderzoek.amsterdam.nl/artikel/copyright
+  Note          Population on 1 January of each year.
+
+Households, 2021–2025
+  Provider      Onderzoek en Statistiek (O&S), Gemeente Amsterdam
+  Dataset       Basisbestand Gebieden Amsterdam (BBGA)
+  Code          BEVHUISHOUDENHH
+  Address       https://api.data.amsterdam.nl/v1/bbga/kerncijfers/?indicatorDefinitieId=BEVHUISHOUDENHH
+  Page          https://onderzoek.amsterdam.nl/dataset/basisbestand-gebieden-amsterdam-bbga
+  Retrieved     not recorded
+  Compared      with the provider on 2026-12-26: 125 of 125 values identical
+  License       CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+  Confirmed at  https://onderzoek.amsterdam.nl/artikel/copyright
+  Note          Households on 1 January of each year.
+
+Land area, 2021–2025
+  Provider      Onderzoek en Statistiek (O&S), Gemeente Amsterdam
+  Dataset       Basisbestand Gebieden Amsterdam (BBGA)
+  Code          ORLAND
+  Address       https://api.data.amsterdam.nl/v1/bbga/kerncijfers/?indicatorDefinitieId=ORLAND
+  Page          https://onderzoek.amsterdam.nl/dataset/basisbestand-gebieden-amsterdam-bbga
+  Retrieved     not recorded
+  Compared      with the provider on 2026-12-26: 125 of 125 values identical
+  License       CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+  Confirmed at  https://onderzoek.amsterdam.nl/artikel/copyright
+  Note          Area without inland water, published in hectares and shown
+                here in km² (÷ 100). The provider states no reference date
+                within the year.
+
+Public green area, 2021–2025
+  Provider      Onderzoek en Statistiek (O&S), Gemeente Amsterdam
+  Dataset       Basisbestand Gebieden Amsterdam (BBGA)
+  Code          ORPUBGROEN
+  Address       https://api.data.amsterdam.nl/v1/bbga/kerncijfers/?indicatorDefinitieId=ORPUBGROEN
+  Page          https://onderzoek.amsterdam.nl/dataset/basisbestand-gebieden-amsterdam-bbga
+  Retrieved     not recorded
+  Compared      with the provider on 2026-12-26: 125 of 125 values identical
+  License       CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+  Confirmed at  https://onderzoek.amsterdam.nl/artikel/copyright
+  Note          Public green without agricultural green, published in hectares
+                and shown here in m² (× 10,000). The provider draws it from
+                maps that include Kadaster's Top10NL and states no reference
+                date within the year.
+
+Annual mean PM2.5, 1 km grid, 2021–2025
+  Provider      RIVM, the Dutch National Institute for Public Health and the
+                Environment
+  Dataset       Grootschalige Concentratiekaarten Nederland (GCN)
+  Code          conc_PM25
+  Address       https://data.rivm.nl/data/gcn/
+  Files         conc_pm25_2021.zip, conc_pm25_2022.zip, conc_pm25_2023.zip,
+                conc_PM25_2024.zip, conc_PM25_2025.zip
+  Page          https://www.rivm.nl/gcn-gdn-kaarten/concentratiekaarten
+  Retrieved     not recorded
+  Compared      with the provider on 2026-12-26: 5 of 5 files identical
+  License       Public Domain Mark 1.0,
+                https://creativecommons.org/publicdomain/mark/1.0/ (For the
+                2024 and 2025 maps. No license is stated for the 2021, 2022
+                and 2023 files)
+  Confirmed at  https://data.rivm.nl/meta/srv/api/records/2f15feed-8b8f-43d4-87ef-aa7d6831f5ca/formatters/xml
+  Note          Modelled maps calibrated on measurements, not a direct
+                measurement in each district.
+
+Boundaries of the 25 districts, with water
+  Provider      Gemeente Amsterdam
+  Dataset       Maps Data
+  Code          INDELING_GEBIED
+  Address       https://maps.amsterdam.nl/open_geodata/geojson_lnglat.php?KAARTLAAG=INDELING_GEBIED&THEMA=gebiedsindeling
+  Page          https://maps.amsterdam.nl/open_geodata/?k=204
+  Retrieved     not recorded
+  Compared      with the provider on 2026-12-26: 25 of 25 districts identical
+  License       Gemeente Amsterdam Maps Data terms,
+                https://maps.amsterdam.nl/open_geodata/terms.php
+  Confirmed at  https://maps.amsterdam.nl/open_geodata/terms.php
+  Note          Used to draw the districts on the map; no indicator uses it.
+                The original dataset is freely available from Gemeente
+                Amsterdam under these terms, and the same terms apply to the
+                copy published here.
+
+Boundaries of the 25 districts, land only
+  Provider      Gemeente Amsterdam
+  Dataset       Maps Data
+  Code          INDELING_GEBIED_EXWATER
+  Address       https://maps.amsterdam.nl/open_geodata/geojson_lnglat.php?KAARTLAAG=INDELING_GEBIED_EXWATER&THEMA=gebiedsindeling
+  Page          https://maps.amsterdam.nl/open_geodata/?k=204
+  Retrieved     not recorded
+  Compared      with the provider on 2026-12-26: 25 of 25 districts identical
+  License       Gemeente Amsterdam Maps Data terms,
+                https://maps.amsterdam.nl/open_geodata/terms.php
+  Confirmed at  https://maps.amsterdam.nl/open_geodata/terms.php
+  Note          Today's boundaries, applied to every year. The original
+                dataset is freely available from Gemeente Amsterdam under
+                these terms, and the same terms apply to the copy published
+                here.
+
+Public transport stops
+  Provider      OpenStreetMap contributors, through OpenFreeMap and
+                OpenMapTiles
+  Dataset       OpenStreetMap
+  Code          poi: bus, railway, ferry_terminal
+  Address       https://tiles.openfreemap.org/planet
+  Page          https://openfreemap.org/
+  Retrieved     not recorded
+  License       ODbL 1.0, https://opendatacommons.org/licenses/odbl/1-0/
+  Confirmed at  https://www.openstreetmap.org/copyright
+  Note          The network at download time, in the 25 districts and up to
+                1.2 km around them, applied to every year: 1,369 bus, 434
+                tram, 36 metro, 17 rail and 57 ferry stops.
+
+Building footprints and heights
+  Provider      OpenStreetMap contributors, through OpenFreeMap and
+                OpenMapTiles
+  Dataset       OpenStreetMap
+  Code          building: render_height
+  Address       https://tiles.openfreemap.org/planet
+  Page          https://openfreemap.org/
+  Retrieved     not recorded
+  License       ODbL 1.0, https://opendatacommons.org/licenses/odbl/1-0/
+  Confirmed at  https://www.openstreetmap.org/copyright
+  Note          The buildings at download time, applied to every year. A
+                building with no recorded height gets one estimated from its
+                floors, or 5 m when the floors are missing too.
+
+Basemap, roads, water, parks and transit lines
+  Provider      OpenStreetMap contributors, through OpenFreeMap and
+                OpenMapTiles
+  Dataset       OpenStreetMap
+  Code          transportation · water · waterway · landcover · landuse · park
+                · aeroway
+  Address       https://tiles.openfreemap.org/planet
+  Page          https://openfreemap.org/
+  Retrieved     not recorded
+  License       ODbL 1.0, https://opendatacommons.org/licenses/odbl/1-0/
+  Confirmed at  https://www.openstreetmap.org/copyright
+  Note          Drawn on the map only; no indicator uses it.
+
+------------------------------------------------------------------------------
+Published or computed
+------------------------------------------------------------------------------
+
+Total urban population (VAR_POP_TOTAL)
+  Districts     published by the provider.
+  Whole city    computed by the Urban Observatory. Sum of the municipality's
+                figures for the 25 districts. The sum leaves out Westpoort,
+                which lies outside these districts.
+  From          Population
+
+Total households (VAR_HOUSEHOLDS_TOTAL)
+  Districts     published by the provider.
+  Whole city    computed by the Urban Observatory. Sum of the municipality's
+                figures for the 25 districts, without Westpoort.
+  From          Households
+
+Urban area (VAR_URBAN_AREA_SQKM)
+  Districts     published by the provider. Converted from hectares to km².
+  Whole city    computed by the Urban Observatory. Sum of the land area of the
+                25 districts, without Westpoort.
+  From          Land area
+
+Public green/open space area (VAR_GREEN_SPACE_SQM)
+  Districts     published by the provider. Converted from hectares to m².
+  Whole city    computed by the Urban Observatory. Sum of the public green
+                area of the 25 districts, without Westpoort.
+  From          Public green area
+
+Population with convenient public transport access (VAR_POP_PT_ACCESS)
+  Districts     computed by the Urban Observatory. An estimate: the share of
+                the district's building volume within 500 m of a bus or tram
+                stop, or 1,000 m of a metro, rail or ferry stop, in a straight
+                line, multiplied by the district's population.
+  Whole city    computed by the Urban Observatory. Sum of the estimates for
+                the 25 districts. Each district's estimate is the share of its
+                building volume near public transport stops, multiplied by its
+                population.
+  From          Public transport stops; Building footprints and heights;
+                Boundaries of the 25 districts, land only; Population
+
+Annual PM2.5 average (VAR_PM25_ANNUAL)
+  Districts     computed by the Urban Observatory. Mean of the cells of RIVM's
+                annual 1 km map that lie on the district's land, weighted by
+                area.
+  Whole city    computed by the Urban Observatory. Mean of the 25 districts,
+                weighted by population. Each district's value is the mean of
+                the cells of RIVM's annual map on its land.
+  From          Annual mean PM2.5, 1 km grid; Boundaries of the 25 districts,
+                land only; Population
+
+------------------------------------------------------------------------------
+Comparing years
+------------------------------------------------------------------------------
+
+Each year is a separate RIVM map. RIVM says figures from different calculation
+rounds should not be read as one series, so part of a difference can come from
+the calculation.
+  https://www.rivm.nl/gcn-gdn-kaarten/concentratiekaarten/downloaden/archief
+
+The stops and buildings come from one download, applied to every year. A
+change here comes from the population figures, not from a change in service.
+
+Weesp became part of Amsterdam on 24 March 2022. Its residents and land are in
+the municipality's figures used here from 2023, not before.
+  https://onderzoek.amsterdam.nl/dataset/basisbestand-gebieden-amsterdam-bbga
+
+------------------------------------------------------------------------------
+Files made from OpenStreetMap
+------------------------------------------------------------------------------
+
+Contains information from OpenStreetMap, which is made available under the
+Open Database License (ODbL) 1.0. (c) OpenStreetMap contributors,
+https://www.openstreetmap.org/copyright. The data files below are extracts of
+that database and are available under the same license:
+https://opendatacommons.org/licenses/odbl/1-0/
+
+  cities/amsterdam/layers/parks.geojson
+  cities/amsterdam/layers/transit.geojson
+  cities/amsterdam/layers/stations.geojson
+  cities/amsterdam/layers/stops.json
+  cities/amsterdam/layers/buildings/
+  cities/amsterdam/layers/twin/
+
+Map credit: OpenFreeMap (c) OpenMapTiles Data from OpenStreetMap
+  https://openfreemap.org  https://openmaptiles.org
+  https://www.openstreetmap.org/copyright
+
+------------------------------------------------------------------------------
+Files made from the city's boundaries
+------------------------------------------------------------------------------
+
+The original dataset is freely available from Gemeente Amsterdam under its
+Maps Data terms, and the same terms apply to these copies:
+https://maps.amsterdam.nl/open_geodata/terms.php
+
+  cities/amsterdam/areas.geojson
+  cities/amsterdam/land.geojson

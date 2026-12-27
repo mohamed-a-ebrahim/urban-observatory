@@ -1,0 +1,85 @@
+{
+  "city_id": "amsterdam",
+  "agencies": [
+    {
+      "agency_id": "gemeente_amsterdam_os",
+      "name_en": "Gemeente Amsterdam / Research and Statistics",
+      "name_ar": "بلدية أمستردام / البحث والإحصاء",
+      "agency_type": "municipal_statistics_unit",
+      "administrative_level": "city",
+      "contact_status": "has_contact",
+      "communication_automation": "not_implemented_file_first",
+      "notes": "Editable local agency registry entry."
+    },
+    {
+      "agency_id": "gemeente_amsterdam_public_space",
+      "name_en": "Gemeente Amsterdam / Public Space",
+      "name_ar": "بلدية أمستردام / الفضاء العام",
+      "agency_type": "municipality",
+      "administrative_level": "city",
+      "contact_status": "missing_contact",
+      "communication_automation": "not_implemented_file_first",
+      "notes": "Editable local agency registry entry."
+    },
+    {
+      "agency_id": "gemeente_amsterdam_services",
+      "name_en": "Gemeente Amsterdam / Basic Services Coordination",
+      "name_ar": "بلدية أمستردام / تنسيق الخدمات الأساسية",
+      "agency_type": "service_coordination",
+      "administrative_level": "city",
+      "contact_status": "missing_contact",
+      "communication_automation": "not_implemented_file_first",
+      "notes": "Editable local agency registry entry."
+    },
+    {
+      "agency_id": "gemeente_amsterdam_spatial_planning",
+      "name_en": "Gemeente Amsterdam / Spatial Planning",
+      "name_ar": "بلدية أمستردام / التخطيط المكاني",
+      "agency_type": "municipal_planning_unit",
+      "administrative_level": "city",
+      "contact_status": "missing_contact",
+      "communication_automation": "not_implemented_file_first",
+      "notes": "Editable local agency registry entry."
+    },
+    {
+      "agency_id": "gemeente_amsterdam_traffic_safety",
+      "name_en": "Gemeente Amsterdam / Traffic Safety",
+      "name_ar": "بلدية أمستردام / السلامة المرورية",
+      "agency_type": "traffic_safety_unit",
+      "administrative_level": "city",
+      "contact_status": "missing_contact",
+      "communication_automation": "not_implemented_file_first",
+      "notes": "Editable local agency registry entry."
+    },
+    {
+      "agency_id": "omgevingsdienst_noordzeekanaalgebied",
+      "name_en": "Omgevingsdienst Noordzeekanaalgebied",
+      "name_ar": "هيئة البيئة لمنطقة قناة بحر الشمال",
+      "agency_type": "environment_authority",
+      "administrative_level": "region",
+      "contact_status": "missing_contact",
+      "communication_automation": "not_implemented_file_first",
+      "notes": "Editable local agency registry entry."
+    },
+    {
+      "agency_id": "vervoerregio_amsterdam",
+      "name_en": "Vervoerregio Amsterdam",
+      "name_ar": "هيئة النقل في منطقة أمستردام",
+      "agency_type": "transport_authority",
+      "administrative_level": "region",
+      "contact_status": "has_contact",
+      "communication_automation": "not_implemented_file_first",
+      "notes": "Editable local agency registry entry."
+    },
+    {
+      "agency_id": "waternet",
+      "name_en": "Waternet",
+      "name_ar": "ووترنت",
+      "agency_type": "utility_operator",
+      "administrative_level": "city_region",
+      "contact_status": "has_contact",
+      "communication_automation": "not_implemented_file_first",
+      "notes": "Editable local agency registry entry."
+    }
+  ]
+}

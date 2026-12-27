@@ -1,0 +1,12 @@
+{
+  "bounds": [
+    4.31127,
+    51.9843504,
+    5.55127,
+    52.7243099
+  ],
+  "projection": "mercator",
+  "width": 4096,
+  "height": 4002,
+  "attribution": "© OpenStreetMap contributors · OpenFreeMap / OpenMapTiles"
+}

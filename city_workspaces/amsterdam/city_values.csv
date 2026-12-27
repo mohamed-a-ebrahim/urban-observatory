@@ -1,0 +1,6 @@
+period,variable_id,value,quality_status,source
+2021,VAR_TRAFFIC_FATALITIES,21,validated,CBS — road traffic deaths in the municipality of Amsterdam 2021 (maatwerk vervoerregio Amsterdam 2014–2025)
+2022,VAR_TRAFFIC_FATALITIES,17,validated,CBS — road traffic deaths in the municipality of Amsterdam 2022 (maatwerk vervoerregio Amsterdam 2014–2025)
+2023,VAR_TRAFFIC_FATALITIES,16,validated,CBS — road traffic deaths in the municipality of Amsterdam 2023 (maatwerk vervoerregio Amsterdam 2014–2025)
+2024,VAR_TRAFFIC_FATALITIES,24,validated,CBS — road traffic deaths in the municipality of Amsterdam 2024 (maatwerk vervoerregio Amsterdam 2014–2025)
+2025,VAR_TRAFFIC_FATALITIES,23,validated,CBS — road traffic deaths in the municipality of Amsterdam 2025 (maatwerk vervoerregio Amsterdam 2014–2025)

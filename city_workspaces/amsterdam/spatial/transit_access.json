@@ -1,0 +1,194 @@
+{
+  "indicator_variable": "VAR_POP_PT_ACCESS",
+  "method": {
+    "standard": "SDG 11.2.1 (UN-Habitat): population within 500 m of low-capacity (bus, tram) or 1,000 m of high-capacity (metro, rail, ferry) public transport",
+    "distance": "straight-line (Euclidean) from building centroid to stop \u2014 the official method uses the walking network",
+    "population_weighting": "district population distributed over its buildings by volume (footprint area \u00d7 height, OpenStreetMap); residential use is not distinguished",
+    "stops": "OpenStreetMap via OpenFreeMap vector tiles (z14), today's network applied to every year",
+    "quality": "estimated"
+  },
+  "stops": {
+    "bus": 1369,
+    "ferry": 57,
+    "tram": 434,
+    "rail": 17,
+    "metro": 36
+  },
+  "districts": {
+    "GT21": {
+      "share": 0.9687,
+      "share_low_capacity": 0.9667,
+      "share_high_capacity": 0.899,
+      "buildings": 832,
+      "volume_m3": 18432126
+    },
+    "GK11": {
+      "share": 1.0,
+      "share_low_capacity": 0.9803,
+      "share_high_capacity": 0.577,
+      "buildings": 9995,
+      "volume_m3": 22794391
+    },
+    "GE04": {
+      "share": 1.0,
+      "share_low_capacity": 1.0,
+      "share_high_capacity": 0.6014,
+      "buildings": 3443,
+      "volume_m3": 7907581
+    },
+    "GF08": {
+      "share": 0.9172,
+      "share_low_capacity": 0.8907,
+      "share_high_capacity": 0.0275,
+      "buildings": 4336,
+      "volume_m3": 14496169
+    },
+    "GA01": {
+      "share": 1.0,
+      "share_low_capacity": 1.0,
+      "share_high_capacity": 0.8642,
+      "buildings": 9458,
+      "volume_m3": 22984151
+    },
+    "GM15": {
+      "share": 1.0,
+      "share_low_capacity": 1.0,
+      "share_high_capacity": 0.9575,
+      "buildings": 3684,
+      "volume_m3": 12971869
+    },
+    "GN18": {
+      "share": 0.9442,
+      "share_low_capacity": 0.9346,
+      "share_high_capacity": 0.205,
+      "buildings": 10569,
+      "volume_m3": 11398366
+    },
+    "GS25": {
+      "share": 0.7002,
+      "share_low_capacity": 0.6203,
+      "share_high_capacity": 0.3724,
+      "buildings": 9696,
+      "volume_m3": 11991693
+    },
+    "GT22": {
+      "share": 1.0,
+      "share_low_capacity": 1.0,
+      "share_high_capacity": 0.9371,
+      "buildings": 1891,
+      "volume_m3": 8417496
+    },
+    "GF06": {
+      "share": 0.9704,
+      "share_low_capacity": 0.9195,
+      "share_high_capacity": 0.7768,
+      "buildings": 1479,
+      "volume_m3": 10897550
+    },
+    "GF09": {
+      "share": 0.989,
+      "share_low_capacity": 0.9859,
+      "share_high_capacity": 0.4135,
+      "buildings": 9807,
+      "volume_m3": 8681795
+    },
+    "GA02": {
+      "share": 1.0,
+      "share_low_capacity": 1.0,
+      "share_high_capacity": 0.962,
+      "buildings": 7513,
+      "volume_m3": 27449514
+    },
+    "GM17": {
+      "share": 0.9938,
+      "share_low_capacity": 0.9684,
+      "share_high_capacity": 0.747,
+      "buildings": 4163,
+      "volume_m3": 10455825
+    },
+    "GT23": {
+      "share": 1.0,
+      "share_low_capacity": 0.9972,
+      "share_high_capacity": 1.0,
+      "buildings": 6652,
+      "volume_m3": 12687478
+    },
+    "GM14": {
+      "share": 1.0,
+      "share_low_capacity": 1.0,
+      "share_high_capacity": 1.0,
+      "buildings": 3914,
+      "volume_m3": 9733162
+    },
+    "GF07": {
+      "share": 0.9997,
+      "share_low_capacity": 0.9831,
+      "share_high_capacity": 0.615,
+      "buildings": 8258,
+      "volume_m3": 9435080
+    },
+    "GE03": {
+      "share": 1.0,
+      "share_low_capacity": 1.0,
+      "share_high_capacity": 0.4738,
+      "buildings": 5175,
+      "volume_m3": 14299597
+    },
+    "GK12": {
+      "share": 0.9994,
+      "share_low_capacity": 0.9991,
+      "share_high_capacity": 0.8559,
+      "buildings": 3194,
+      "volume_m3": 23823318
+    },
+    "GN20": {
+      "share": 0.9565,
+      "share_low_capacity": 0.9456,
+      "share_high_capacity": 0.7028,
+      "buildings": 5405,
+      "volume_m3": 11288055
+    },
+    "GT24": {
+      "share": 0.9674,
+      "share_low_capacity": 0.9325,
+      "share_high_capacity": 0.9602,
+      "buildings": 5835,
+      "volume_m3": 8141504
+    },
+    "GE05": {
+      "share": 1.0,
+      "share_low_capacity": 1.0,
+      "share_high_capacity": 0.0934,
+      "buildings": 9996,
+      "volume_m3": 19096686
+    },
+    "GK13": {
+      "share": 1.0,
+      "share_low_capacity": 0.9874,
+      "share_high_capacity": 0.9997,
+      "buildings": 9526,
+      "volume_m3": 18065237
+    },
+    "GN19": {
+      "share": 1.0,
+      "share_low_capacity": 0.9451,
+      "share_high_capacity": 0.957,
+      "buildings": 9227,
+      "volume_m3": 16082608
+    },
+    "GF10": {
+      "share": 1.0,
+      "share_low_capacity": 0.9995,
+      "share_high_capacity": 0.9988,
+      "buildings": 3580,
+      "volume_m3": 16343792
+    },
+    "GM16": {
+      "share": 1.0,
+      "share_low_capacity": 0.9097,
+      "share_high_capacity": 0.9208,
+      "buildings": 7277,
+      "volume_m3": 16851743
+    }
+  }
+}

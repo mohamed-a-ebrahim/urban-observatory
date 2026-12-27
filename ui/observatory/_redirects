@@ -1,0 +1,11 @@
+# امنع الوصول المباشر لقاعدة المعرفة الخام — أجبر 404 حتى لو بقيت نسخة قديمة من الملف
+# Block direct access to the raw knowledge base — force 404 even if a stale file lingers
+/data/catalog.json  /index.html  404!
+
+# نص الرخصة على عنوان واحد ثابت: /LICENSE.txt ملف حقيقي، فلا تلتقطه القاعدة العامة تحت
+# One stable address for the license: /LICENSE.txt is a real file, so the catch-all below never
+# takes it. The two other names people try lead to it.
+/LICENSE     /LICENSE.txt  301
+/LICENSE.md  /LICENSE.txt  301
+
+/* /index.html 200

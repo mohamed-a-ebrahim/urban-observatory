@@ -1,0 +1,751 @@
+period,area_id,variable_id,value,quality_status,source
+2021,GA01,VAR_GREEN_SPACE_SQM,19550.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2021
+2021,GA01,VAR_HOUSEHOLDS_TOTAL,28470.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2021
+2021,GA01,VAR_PM25_ANNUAL,11.55,validated,"RIVM GCN 2021 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2021,GA01,VAR_POP_PT_ACCESS,43491.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2021"
+2021,GA01,VAR_POP_TOTAL,43491.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2021
+2021,GA01,VAR_URBAN_AREA_SQKM,2.7172,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2021
+2021,GA02,VAR_GREEN_SPACE_SQM,237589.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2021
+2021,GA02,VAR_HOUSEHOLDS_TOTAL,27240.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2021
+2021,GA02,VAR_PM25_ANNUAL,11.07,validated,"RIVM GCN 2021 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2021,GA02,VAR_POP_PT_ACCESS,43592.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2021"
+2021,GA02,VAR_POP_TOTAL,43592.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2021
+2021,GA02,VAR_URBAN_AREA_SQKM,3.5255,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2021
+2021,GE03,VAR_GREEN_SPACE_SQM,863609.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2021
+2021,GE03,VAR_HOUSEHOLDS_TOTAL,22775.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2021
+2021,GE03,VAR_PM25_ANNUAL,10.51,validated,"RIVM GCN 2021 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2021,GE03,VAR_POP_PT_ACCESS,38447.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2021"
+2021,GE03,VAR_POP_TOTAL,38447.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2021
+2021,GE03,VAR_URBAN_AREA_SQKM,4.1825,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2021
+2021,GE04,VAR_GREEN_SPACE_SQM,323784.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2021
+2021,GE04,VAR_HOUSEHOLDS_TOTAL,19265.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2021
+2021,GE04,VAR_PM25_ANNUAL,11.1,validated,"RIVM GCN 2021 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2021,GE04,VAR_POP_PT_ACCESS,35799.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2021"
+2021,GE04,VAR_POP_TOTAL,35799.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2021
+2021,GE04,VAR_URBAN_AREA_SQKM,2.0817,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2021
+2021,GE05,VAR_GREEN_SPACE_SQM,137588.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2021
+2021,GE05,VAR_HOUSEHOLDS_TOTAL,44190.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2021
+2021,GE05,VAR_PM25_ANNUAL,12.16,validated,"RIVM GCN 2021 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2021,GE05,VAR_POP_PT_ACCESS,73784.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2021"
+2021,GE05,VAR_POP_TOTAL,73784.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2021
+2021,GE05,VAR_URBAN_AREA_SQKM,3.0928,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2021
+2021,GF06,VAR_GREEN_SPACE_SQM,3612726.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2021
+2021,GF06,VAR_HOUSEHOLDS_TOTAL,705.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2021
+2021,GF06,VAR_PM25_ANNUAL,8.57,validated,"RIVM GCN 2021 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2021,GF06,VAR_POP_PT_ACCESS,828.7216,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2021"
+2021,GF06,VAR_POP_TOTAL,854.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2021
+2021,GF06,VAR_URBAN_AREA_SQKM,6.9305,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2021
+2021,GF07,VAR_GREEN_SPACE_SQM,2802219.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2021
+2021,GF07,VAR_HOUSEHOLDS_TOTAL,20950.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2021
+2021,GF07,VAR_PM25_ANNUAL,9.14,validated,"RIVM GCN 2021 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2021,GF07,VAR_POP_PT_ACCESS,45782.2612,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2021"
+2021,GF07,VAR_POP_TOTAL,45796.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2021
+2021,GF07,VAR_URBAN_AREA_SQKM,6.5598,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2021
+2021,GF08,VAR_GREEN_SPACE_SQM,2668372.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2021
+2021,GF08,VAR_HOUSEHOLDS_TOTAL,19625.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2021
+2021,GF08,VAR_PM25_ANNUAL,9.01,validated,"RIVM GCN 2021 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2021,GF08,VAR_POP_PT_ACCESS,36584.3564,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2021"
+2021,GF08,VAR_POP_TOTAL,39887.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2021
+2021,GF08,VAR_URBAN_AREA_SQKM,8.1542,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2021
+2021,GF09,VAR_GREEN_SPACE_SQM,2030203.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2021
+2021,GF09,VAR_HOUSEHOLDS_TOTAL,12300.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2021
+2021,GF09,VAR_PM25_ANNUAL,9.23,validated,"RIVM GCN 2021 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2021,GF09,VAR_POP_PT_ACCESS,28120.237,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2021"
+2021,GF09,VAR_POP_TOTAL,28433.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2021
+2021,GF09,VAR_URBAN_AREA_SQKM,5.9236,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2021
+2021,GF10,VAR_GREEN_SPACE_SQM,1823940.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2021
+2021,GF10,VAR_HOUSEHOLDS_TOTAL,23530.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2021
+2021,GF10,VAR_PM25_ANNUAL,10.2,validated,"RIVM GCN 2021 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2021,GF10,VAR_POP_PT_ACCESS,44552.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2021"
+2021,GF10,VAR_POP_TOTAL,44552.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2021
+2021,GF10,VAR_URBAN_AREA_SQKM,5.185,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2021
+2021,GK11,VAR_GREEN_SPACE_SQM,619954.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2021
+2021,GK11,VAR_HOUSEHOLDS_TOTAL,29400.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2021
+2021,GK11,VAR_PM25_ANNUAL,11.08,validated,"RIVM GCN 2021 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2021,GK11,VAR_POP_PT_ACCESS,54230.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2021"
+2021,GK11,VAR_POP_TOTAL,54230.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2021
+2021,GK11,VAR_URBAN_AREA_SQKM,4.901,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2021
+2021,GK12,VAR_GREEN_SPACE_SQM,2348210.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2021
+2021,GK12,VAR_HOUSEHOLDS_TOTAL,15295.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2021
+2021,GK12,VAR_PM25_ANNUAL,9.76,validated,"RIVM GCN 2021 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2021,GK12,VAR_POP_PT_ACCESS,26826.8942,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2021"
+2021,GK12,VAR_POP_TOTAL,26843.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2021
+2021,GK12,VAR_URBAN_AREA_SQKM,6.7285,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2021
+2021,GK13,VAR_GREEN_SPACE_SQM,477820.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2021
+2021,GK13,VAR_HOUSEHOLDS_TOTAL,38955.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2021
+2021,GK13,VAR_PM25_ANNUAL,11.38,validated,"RIVM GCN 2021 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2021,GK13,VAR_POP_PT_ACCESS,64228.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2021"
+2021,GK13,VAR_POP_TOTAL,64228.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2021
+2021,GK13,VAR_URBAN_AREA_SQKM,3.6915,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2021
+2021,GM14,VAR_GREEN_SPACE_SQM,250774.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2021
+2021,GM14,VAR_HOUSEHOLDS_TOTAL,20250.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2021
+2021,GM14,VAR_PM25_ANNUAL,11.33,validated,"RIVM GCN 2021 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2021,GM14,VAR_POP_PT_ACCESS,35698.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2021"
+2021,GM14,VAR_POP_TOTAL,35698.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2021
+2021,GM14,VAR_URBAN_AREA_SQKM,2.0463,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2021
+2021,GM15,VAR_GREEN_SPACE_SQM,556283.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2021
+2021,GM15,VAR_HOUSEHOLDS_TOTAL,21835.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2021
+2021,GM15,VAR_PM25_ANNUAL,10.23,validated,"RIVM GCN 2021 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2021,GM15,VAR_POP_PT_ACCESS,41027.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2021"
+2021,GM15,VAR_POP_TOTAL,41027.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2021
+2021,GM15,VAR_URBAN_AREA_SQKM,2.8446,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2021
+2021,GM16,VAR_GREEN_SPACE_SQM,2648814.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2021
+2021,GM16,VAR_HOUSEHOLDS_TOTAL,20685.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2021
+2021,GM16,VAR_PM25_ANNUAL,9.87,validated,"RIVM GCN 2021 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2021,GM16,VAR_POP_PT_ACCESS,35817.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2021"
+2021,GM16,VAR_POP_TOTAL,35817.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2021
+2021,GM16,VAR_URBAN_AREA_SQKM,8.0348,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2021
+2021,GM17,VAR_GREEN_SPACE_SQM,1609984.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2021
+2021,GM17,VAR_HOUSEHOLDS_TOTAL,12620.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2021
+2021,GM17,VAR_PM25_ANNUAL,8.51,validated,"RIVM GCN 2021 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2021,GM17,VAR_POP_PT_ACCESS,28731.7518,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2021"
+2021,GM17,VAR_POP_TOTAL,28911.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2021
+2021,GM17,VAR_URBAN_AREA_SQKM,5.0188,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2021
+2021,GN18,VAR_GREEN_SPACE_SQM,2825392.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2021
+2021,GN18,VAR_HOUSEHOLDS_TOTAL,17960.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2021
+2021,GN18,VAR_PM25_ANNUAL,9.19,validated,"RIVM GCN 2021 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2021,GN18,VAR_POP_PT_ACCESS,37002.2538,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2021"
+2021,GN18,VAR_POP_TOTAL,39189.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2021
+2021,GN18,VAR_URBAN_AREA_SQKM,7.7593,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2021
+2021,GN19,VAR_GREEN_SPACE_SQM,1323132.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2021
+2021,GN19,VAR_HOUSEHOLDS_TOTAL,16695.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2021
+2021,GN19,VAR_PM25_ANNUAL,9.41,validated,"RIVM GCN 2021 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2021,GN19,VAR_POP_PT_ACCESS,30689.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2021"
+2021,GN19,VAR_POP_TOTAL,30689.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2021
+2021,GN19,VAR_URBAN_AREA_SQKM,5.56,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2021
+2021,GN20,VAR_GREEN_SPACE_SQM,8987598.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2021
+2021,GN20,VAR_HOUSEHOLDS_TOTAL,15065.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2021
+2021,GN20,VAR_PM25_ANNUAL,8.17,validated,"RIVM GCN 2021 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2021,GN20,VAR_POP_PT_ACCESS,29660.1085,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2021"
+2021,GN20,VAR_POP_TOTAL,31009.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2021
+2021,GN20,VAR_URBAN_AREA_SQKM,26.6903,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2021
+2021,GS25,VAR_GREEN_SPACE_SQM,978418.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2021
+2021,GS25,VAR_HOUSEHOLDS_TOTAL,705.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2021
+2021,GS25,VAR_PM25_ANNUAL,8.54,validated,"RIVM GCN 2021 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2021,GS25,VAR_POP_PT_ACCESS,1165.1328,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2021"
+2021,GS25,VAR_POP_TOTAL,1664.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2021
+2021,GS25,VAR_URBAN_AREA_SQKM,1.6534,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2021
+2021,GT21,VAR_GREEN_SPACE_SQM,2159418.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2021
+2021,GT21,VAR_HOUSEHOLDS_TOTAL,1360.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2021
+2021,GT21,VAR_PM25_ANNUAL,9.01,validated,"RIVM GCN 2021 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2021,GT21,VAR_POP_PT_ACCESS,1573.1688,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2021"
+2021,GT21,VAR_POP_TOTAL,1624.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2021
+2021,GT21,VAR_URBAN_AREA_SQKM,4.7639,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2021
+2021,GT22,VAR_GREEN_SPACE_SQM,1172785.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2021
+2021,GT22,VAR_HOUSEHOLDS_TOTAL,14140.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2021
+2021,GT22,VAR_PM25_ANNUAL,9.75,validated,"RIVM GCN 2021 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2021,GT22,VAR_POP_PT_ACCESS,24563.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2021"
+2021,GT22,VAR_POP_TOTAL,24563.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2021
+2021,GT22,VAR_URBAN_AREA_SQKM,2.9462,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2021
+2021,GT23,VAR_GREEN_SPACE_SQM,1635047.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2021
+2021,GT23,VAR_HOUSEHOLDS_TOTAL,15340.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2021
+2021,GT23,VAR_PM25_ANNUAL,9.61,validated,"RIVM GCN 2021 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2021,GT23,VAR_POP_PT_ACCESS,29846.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2021"
+2021,GT23,VAR_POP_TOTAL,29846.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2021
+2021,GT23,VAR_URBAN_AREA_SQKM,3.6819,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2021
+2021,GT24,VAR_GREEN_SPACE_SQM,3231817.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2021
+2021,GT24,VAR_HOUSEHOLDS_TOTAL,16545.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2021
+2021,GT24,VAR_PM25_ANNUAL,9.32,validated,"RIVM GCN 2021 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2021,GT24,VAR_POP_PT_ACCESS,31323.4446,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2021"
+2021,GT24,VAR_POP_TOTAL,32379.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2021
+2021,GT24,VAR_URBAN_AREA_SQKM,6.502,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2021
+2022,GA01,VAR_GREEN_SPACE_SQM,26109.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2022
+2022,GA01,VAR_HOUSEHOLDS_TOTAL,29020.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2022
+2022,GA01,VAR_PM25_ANNUAL,10.13,validated,"RIVM GCN 2022 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2022,GA01,VAR_POP_PT_ACCESS,44009.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2022"
+2022,GA01,VAR_POP_TOTAL,44009.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2022
+2022,GA01,VAR_URBAN_AREA_SQKM,2.7171,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2022
+2022,GA02,VAR_GREEN_SPACE_SQM,240425.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2022
+2022,GA02,VAR_HOUSEHOLDS_TOTAL,27550.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2022
+2022,GA02,VAR_PM25_ANNUAL,9.94,validated,"RIVM GCN 2022 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2022,GA02,VAR_POP_PT_ACCESS,43970.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2022"
+2022,GA02,VAR_POP_TOTAL,43970.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2022
+2022,GA02,VAR_URBAN_AREA_SQKM,3.5255,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2022
+2022,GE03,VAR_GREEN_SPACE_SQM,900650.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2022
+2022,GE03,VAR_HOUSEHOLDS_TOTAL,23500.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2022
+2022,GE03,VAR_PM25_ANNUAL,9.86,validated,"RIVM GCN 2022 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2022,GE03,VAR_POP_PT_ACCESS,39403.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2022"
+2022,GE03,VAR_POP_TOTAL,39403.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2022
+2022,GE03,VAR_URBAN_AREA_SQKM,4.1701,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2022
+2022,GE04,VAR_GREEN_SPACE_SQM,321720.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2022
+2022,GE04,VAR_HOUSEHOLDS_TOTAL,19535.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2022
+2022,GE04,VAR_PM25_ANNUAL,9.96,validated,"RIVM GCN 2022 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2022,GE04,VAR_POP_PT_ACCESS,36020.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2022"
+2022,GE04,VAR_POP_TOTAL,36020.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2022
+2022,GE04,VAR_URBAN_AREA_SQKM,2.0817,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2022
+2022,GE05,VAR_GREEN_SPACE_SQM,138273.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2022
+2022,GE05,VAR_HOUSEHOLDS_TOTAL,44435.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2022
+2022,GE05,VAR_PM25_ANNUAL,10.4,validated,"RIVM GCN 2022 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2022,GE05,VAR_POP_PT_ACCESS,73485.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2022"
+2022,GE05,VAR_POP_TOTAL,73485.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2022
+2022,GE05,VAR_URBAN_AREA_SQKM,3.0928,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2022
+2022,GF06,VAR_GREEN_SPACE_SQM,3586292.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2022
+2022,GF06,VAR_HOUSEHOLDS_TOTAL,900.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2022
+2022,GF06,VAR_PM25_ANNUAL,9.0,validated,"RIVM GCN 2022 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2022,GF06,VAR_POP_PT_ACCESS,1062.588,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2022"
+2022,GF06,VAR_POP_TOTAL,1095.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2022
+2022,GF06,VAR_URBAN_AREA_SQKM,6.8974,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2022
+2022,GF07,VAR_GREEN_SPACE_SQM,2755343.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2022
+2022,GF07,VAR_HOUSEHOLDS_TOTAL,20985.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2022
+2022,GF07,VAR_PM25_ANNUAL,8.99,validated,"RIVM GCN 2022 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2022,GF07,VAR_POP_PT_ACCESS,45588.3194,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2022"
+2022,GF07,VAR_POP_TOTAL,45602.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2022
+2022,GF07,VAR_URBAN_AREA_SQKM,6.5568,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2022
+2022,GF08,VAR_GREEN_SPACE_SQM,2637215.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2022
+2022,GF08,VAR_HOUSEHOLDS_TOTAL,19985.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2022
+2022,GF08,VAR_PM25_ANNUAL,8.81,validated,"RIVM GCN 2022 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2022,GF08,VAR_POP_PT_ACCESS,36961.3256,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2022"
+2022,GF08,VAR_POP_TOTAL,40298.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2022
+2022,GF08,VAR_URBAN_AREA_SQKM,8.1484,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2022
+2022,GF09,VAR_GREEN_SPACE_SQM,2052365.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2022
+2022,GF09,VAR_HOUSEHOLDS_TOTAL,12715.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2022
+2022,GF09,VAR_PM25_ANNUAL,9.07,validated,"RIVM GCN 2022 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2022,GF09,VAR_POP_PT_ACCESS,28663.198,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2022"
+2022,GF09,VAR_POP_TOTAL,28982.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2022
+2022,GF09,VAR_URBAN_AREA_SQKM,5.9206,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2022
+2022,GF10,VAR_GREEN_SPACE_SQM,1824678.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2022
+2022,GF10,VAR_HOUSEHOLDS_TOTAL,24270.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2022
+2022,GF10,VAR_PM25_ANNUAL,9.57,validated,"RIVM GCN 2022 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2022,GF10,VAR_POP_PT_ACCESS,45411.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2022"
+2022,GF10,VAR_POP_TOTAL,45411.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2022
+2022,GF10,VAR_URBAN_AREA_SQKM,5.1839,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2022
+2022,GK11,VAR_GREEN_SPACE_SQM,620242.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2022
+2022,GK11,VAR_HOUSEHOLDS_TOTAL,29665.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2022
+2022,GK11,VAR_PM25_ANNUAL,10.12,validated,"RIVM GCN 2022 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2022,GK11,VAR_POP_PT_ACCESS,54400.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2022"
+2022,GK11,VAR_POP_TOTAL,54400.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2022
+2022,GK11,VAR_URBAN_AREA_SQKM,4.901,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2022
+2022,GK12,VAR_GREEN_SPACE_SQM,2339765.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2022
+2022,GK12,VAR_HOUSEHOLDS_TOTAL,15730.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2022
+2022,GK12,VAR_PM25_ANNUAL,9.38,validated,"RIVM GCN 2022 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2022,GK12,VAR_POP_PT_ACCESS,27455.5168,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2022"
+2022,GK12,VAR_POP_TOTAL,27472.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2022
+2022,GK12,VAR_URBAN_AREA_SQKM,6.7152,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2022
+2022,GK13,VAR_GREEN_SPACE_SQM,478759.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2022
+2022,GK13,VAR_HOUSEHOLDS_TOTAL,39195.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2022
+2022,GK13,VAR_PM25_ANNUAL,10.03,validated,"RIVM GCN 2022 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2022,GK13,VAR_POP_PT_ACCESS,64329.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2022"
+2022,GK13,VAR_POP_TOTAL,64329.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2022
+2022,GK13,VAR_URBAN_AREA_SQKM,3.6915,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2022
+2022,GM14,VAR_GREEN_SPACE_SQM,253231.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2022
+2022,GM14,VAR_HOUSEHOLDS_TOTAL,20310.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2022
+2022,GM14,VAR_PM25_ANNUAL,9.99,validated,"RIVM GCN 2022 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2022,GM14,VAR_POP_PT_ACCESS,35566.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2022"
+2022,GM14,VAR_POP_TOTAL,35566.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2022
+2022,GM14,VAR_URBAN_AREA_SQKM,2.0463,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2022
+2022,GM15,VAR_GREEN_SPACE_SQM,559997.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2022
+2022,GM15,VAR_HOUSEHOLDS_TOTAL,22480.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2022
+2022,GM15,VAR_PM25_ANNUAL,9.44,validated,"RIVM GCN 2022 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2022,GM15,VAR_POP_PT_ACCESS,41750.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2022"
+2022,GM15,VAR_POP_TOTAL,41750.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2022
+2022,GM15,VAR_URBAN_AREA_SQKM,2.8463,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2022
+2022,GM16,VAR_GREEN_SPACE_SQM,2659456.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2022
+2022,GM16,VAR_HOUSEHOLDS_TOTAL,21025.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2022
+2022,GM16,VAR_PM25_ANNUAL,9.38,validated,"RIVM GCN 2022 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2022,GM16,VAR_POP_PT_ACCESS,36216.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2022"
+2022,GM16,VAR_POP_TOTAL,36216.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2022
+2022,GM16,VAR_URBAN_AREA_SQKM,8.0354,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2022
+2022,GM17,VAR_GREEN_SPACE_SQM,1639408.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2022
+2022,GM17,VAR_HOUSEHOLDS_TOTAL,12980.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2022
+2022,GM17,VAR_PM25_ANNUAL,8.56,validated,"RIVM GCN 2022 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2022,GM17,VAR_POP_PT_ACCESS,29291.2612,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2022"
+2022,GM17,VAR_POP_TOTAL,29474.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2022
+2022,GM17,VAR_URBAN_AREA_SQKM,5.9273,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2022
+2022,GN18,VAR_GREEN_SPACE_SQM,2823848.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2022
+2022,GN18,VAR_HOUSEHOLDS_TOTAL,17940.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2022
+2022,GN18,VAR_PM25_ANNUAL,9.19,validated,"RIVM GCN 2022 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2022,GN18,VAR_POP_PT_ACCESS,36914.4432,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2022"
+2022,GN18,VAR_POP_TOTAL,39096.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2022
+2022,GN18,VAR_URBAN_AREA_SQKM,7.7601,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2022
+2022,GN19,VAR_GREEN_SPACE_SQM,1327671.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2022
+2022,GN19,VAR_HOUSEHOLDS_TOTAL,17480.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2022
+2022,GN19,VAR_PM25_ANNUAL,9.28,validated,"RIVM GCN 2022 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2022,GN19,VAR_POP_PT_ACCESS,31878.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2022"
+2022,GN19,VAR_POP_TOTAL,31878.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2022
+2022,GN19,VAR_URBAN_AREA_SQKM,5.5598,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2022
+2022,GN20,VAR_GREEN_SPACE_SQM,8968813.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2022
+2022,GN20,VAR_HOUSEHOLDS_TOTAL,15905.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2022
+2022,GN20,VAR_PM25_ANNUAL,8.39,validated,"RIVM GCN 2022 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2022,GN20,VAR_POP_PT_ACCESS,30789.735,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2022"
+2022,GN20,VAR_POP_TOTAL,32190.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2022
+2022,GN20,VAR_URBAN_AREA_SQKM,26.709,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2022
+2022,GS25,VAR_GREEN_SPACE_SQM,979013.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2022
+2022,GS25,VAR_HOUSEHOLDS_TOTAL,715.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2022
+2022,GS25,VAR_PM25_ANNUAL,8.71,validated,"RIVM GCN 2022 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2022,GS25,VAR_POP_PT_ACCESS,1176.336,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2022"
+2022,GS25,VAR_POP_TOTAL,1680.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2022
+2022,GS25,VAR_URBAN_AREA_SQKM,1.6532,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2022
+2022,GT21,VAR_GREEN_SPACE_SQM,2149881.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2022
+2022,GT21,VAR_HOUSEHOLDS_TOTAL,2085.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2022
+2022,GT21,VAR_PM25_ANNUAL,9.19,validated,"RIVM GCN 2022 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2022,GT21,VAR_POP_PT_ACCESS,2514.7452,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2022"
+2022,GT21,VAR_POP_TOTAL,2596.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2022
+2022,GT21,VAR_URBAN_AREA_SQKM,4.7639,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2022
+2022,GT22,VAR_GREEN_SPACE_SQM,1208853.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2022
+2022,GT22,VAR_HOUSEHOLDS_TOTAL,14145.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2022
+2022,GT22,VAR_PM25_ANNUAL,9.53,validated,"RIVM GCN 2022 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2022,GT22,VAR_POP_PT_ACCESS,24422.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2022"
+2022,GT22,VAR_POP_TOTAL,24422.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2022
+2022,GT22,VAR_URBAN_AREA_SQKM,2.9552,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2022
+2022,GT23,VAR_GREEN_SPACE_SQM,1629073.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2022
+2022,GT23,VAR_HOUSEHOLDS_TOTAL,15395.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2022
+2022,GT23,VAR_PM25_ANNUAL,9.32,validated,"RIVM GCN 2022 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2022,GT23,VAR_POP_PT_ACCESS,29877.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2022"
+2022,GT23,VAR_POP_TOTAL,29877.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2022
+2022,GT23,VAR_URBAN_AREA_SQKM,3.6819,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2022
+2022,GT24,VAR_GREEN_SPACE_SQM,3247812.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2022
+2022,GT24,VAR_HOUSEHOLDS_TOTAL,16460.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2022
+2022,GT24,VAR_PM25_ANNUAL,9.08,validated,"RIVM GCN 2022 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2022,GT24,VAR_POP_PT_ACCESS,31003.2352,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2022"
+2022,GT24,VAR_POP_TOTAL,32048.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2022
+2022,GT24,VAR_URBAN_AREA_SQKM,6.5057,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2022
+2023,GA01,VAR_GREEN_SPACE_SQM,25991.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2023
+2023,GA01,VAR_HOUSEHOLDS_TOTAL,29180.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2023
+2023,GA01,VAR_PM25_ANNUAL,8.81,validated,"RIVM GCN 2023 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2023,GA01,VAR_POP_PT_ACCESS,44179.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2023"
+2023,GA01,VAR_POP_TOTAL,44179.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2023
+2023,GA01,VAR_URBAN_AREA_SQKM,2.7173,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2023
+2023,GA02,VAR_GREEN_SPACE_SQM,243757.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2023
+2023,GA02,VAR_HOUSEHOLDS_TOTAL,28935.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2023
+2023,GA02,VAR_PM25_ANNUAL,8.62,validated,"RIVM GCN 2023 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2023,GA02,VAR_POP_PT_ACCESS,45841.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2023"
+2023,GA02,VAR_POP_TOTAL,45841.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2023
+2023,GA02,VAR_URBAN_AREA_SQKM,3.5261,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2023
+2023,GE03,VAR_GREEN_SPACE_SQM,901410.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2023
+2023,GE03,VAR_HOUSEHOLDS_TOTAL,23855.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2023
+2023,GE03,VAR_PM25_ANNUAL,8.53,validated,"RIVM GCN 2023 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2023,GE03,VAR_POP_PT_ACCESS,39646.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2023"
+2023,GE03,VAR_POP_TOTAL,39646.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2023
+2023,GE03,VAR_URBAN_AREA_SQKM,4.1651,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2023
+2023,GE04,VAR_GREEN_SPACE_SQM,328211.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2023
+2023,GE04,VAR_HOUSEHOLDS_TOTAL,19625.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2023
+2023,GE04,VAR_PM25_ANNUAL,8.64,validated,"RIVM GCN 2023 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2023,GE04,VAR_POP_PT_ACCESS,36162.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2023"
+2023,GE04,VAR_POP_TOTAL,36162.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2023
+2023,GE04,VAR_URBAN_AREA_SQKM,2.0816,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2023
+2023,GE05,VAR_GREEN_SPACE_SQM,139119.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2023
+2023,GE05,VAR_HOUSEHOLDS_TOTAL,44215.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2023
+2023,GE05,VAR_PM25_ANNUAL,9.02,validated,"RIVM GCN 2023 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2023,GE05,VAR_POP_PT_ACCESS,72761.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2023"
+2023,GE05,VAR_POP_TOTAL,72761.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2023
+2023,GE05,VAR_URBAN_AREA_SQKM,3.0928,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2023
+2023,GF06,VAR_GREEN_SPACE_SQM,3528942.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2023
+2023,GF06,VAR_HOUSEHOLDS_TOTAL,945.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2023
+2023,GF06,VAR_PM25_ANNUAL,7.78,validated,"RIVM GCN 2023 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2023,GF06,VAR_POP_PT_ACCESS,1149.924,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2023"
+2023,GF06,VAR_POP_TOTAL,1185.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2023
+2023,GF06,VAR_URBAN_AREA_SQKM,6.8938,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2023
+2023,GF07,VAR_GREEN_SPACE_SQM,2753508.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2023
+2023,GF07,VAR_HOUSEHOLDS_TOTAL,21090.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2023
+2023,GF07,VAR_PM25_ANNUAL,7.8,validated,"RIVM GCN 2023 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2023,GF07,VAR_POP_PT_ACCESS,45614.3116,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2023"
+2023,GF07,VAR_POP_TOTAL,45628.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2023
+2023,GF07,VAR_URBAN_AREA_SQKM,6.5572,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2023
+2023,GF08,VAR_GREEN_SPACE_SQM,2598082.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2023
+2023,GF08,VAR_HOUSEHOLDS_TOTAL,20220.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2023
+2023,GF08,VAR_PM25_ANNUAL,7.67,validated,"RIVM GCN 2023 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2023,GF08,VAR_POP_PT_ACCESS,37350.2184,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2023"
+2023,GF08,VAR_POP_TOTAL,40722.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2023
+2023,GF08,VAR_URBAN_AREA_SQKM,8.149,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2023
+2023,GF09,VAR_GREEN_SPACE_SQM,2048678.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2023
+2023,GF09,VAR_HOUSEHOLDS_TOTAL,12855.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2023
+2023,GF09,VAR_PM25_ANNUAL,7.87,validated,"RIVM GCN 2023 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2023,GF09,VAR_POP_PT_ACCESS,28831.328,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2023"
+2023,GF09,VAR_POP_TOTAL,29152.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2023
+2023,GF09,VAR_URBAN_AREA_SQKM,5.9205,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2023
+2023,GF10,VAR_GREEN_SPACE_SQM,1818389.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2023
+2023,GF10,VAR_HOUSEHOLDS_TOTAL,25250.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2023
+2023,GF10,VAR_PM25_ANNUAL,8.29,validated,"RIVM GCN 2023 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2023,GF10,VAR_POP_PT_ACCESS,46761.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2023"
+2023,GF10,VAR_POP_TOTAL,46761.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2023
+2023,GF10,VAR_URBAN_AREA_SQKM,5.1832,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2023
+2023,GK11,VAR_GREEN_SPACE_SQM,623040.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2023
+2023,GK11,VAR_HOUSEHOLDS_TOTAL,29805.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2023
+2023,GK11,VAR_PM25_ANNUAL,8.71,validated,"RIVM GCN 2023 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2023,GK11,VAR_POP_PT_ACCESS,54493.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2023"
+2023,GK11,VAR_POP_TOTAL,54493.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2023
+2023,GK11,VAR_URBAN_AREA_SQKM,4.9012,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2023
+2023,GK12,VAR_GREEN_SPACE_SQM,2343695.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2023
+2023,GK12,VAR_HOUSEHOLDS_TOTAL,16670.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2023
+2023,GK12,VAR_PM25_ANNUAL,8.1,validated,"RIVM GCN 2023 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2023,GK12,VAR_POP_PT_ACCESS,28946.6216,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2023"
+2023,GK12,VAR_POP_TOTAL,28964.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2023
+2023,GK12,VAR_URBAN_AREA_SQKM,6.7151,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2023
+2023,GK13,VAR_GREEN_SPACE_SQM,482183.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2023
+2023,GK13,VAR_HOUSEHOLDS_TOTAL,39560.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2023
+2023,GK13,VAR_PM25_ANNUAL,8.64,validated,"RIVM GCN 2023 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2023,GK13,VAR_POP_PT_ACCESS,64587.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2023"
+2023,GK13,VAR_POP_TOTAL,64587.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2023
+2023,GK13,VAR_URBAN_AREA_SQKM,3.6915,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2023
+2023,GM14,VAR_GREEN_SPACE_SQM,250472.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2023
+2023,GM14,VAR_HOUSEHOLDS_TOTAL,20400.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2023
+2023,GM14,VAR_PM25_ANNUAL,8.62,validated,"RIVM GCN 2023 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2023,GM14,VAR_POP_PT_ACCESS,35459.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2023"
+2023,GM14,VAR_POP_TOTAL,35459.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2023
+2023,GM14,VAR_URBAN_AREA_SQKM,2.0463,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2023
+2023,GM15,VAR_GREEN_SPACE_SQM,562105.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2023
+2023,GM15,VAR_HOUSEHOLDS_TOTAL,23205.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2023
+2023,GM15,VAR_PM25_ANNUAL,8.2,validated,"RIVM GCN 2023 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2023,GM15,VAR_POP_PT_ACCESS,42656.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2023"
+2023,GM15,VAR_POP_TOTAL,42656.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2023
+2023,GM15,VAR_URBAN_AREA_SQKM,2.8486,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2023
+2023,GM16,VAR_GREEN_SPACE_SQM,2674727.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2023
+2023,GM16,VAR_HOUSEHOLDS_TOTAL,21545.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2023
+2023,GM16,VAR_PM25_ANNUAL,8.07,validated,"RIVM GCN 2023 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2023,GM16,VAR_POP_PT_ACCESS,36924.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2023"
+2023,GM16,VAR_POP_TOTAL,36924.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2023
+2023,GM16,VAR_URBAN_AREA_SQKM,8.0354,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2023
+2023,GM17,VAR_GREEN_SPACE_SQM,1621436.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2023
+2023,GM17,VAR_HOUSEHOLDS_TOTAL,13975.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2023
+2023,GM17,VAR_PM25_ANNUAL,7.46,validated,"RIVM GCN 2023 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2023,GM17,VAR_POP_PT_ACCESS,30621.9594,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2023"
+2023,GM17,VAR_POP_TOTAL,30813.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2023
+2023,GM17,VAR_URBAN_AREA_SQKM,6.1394,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2023
+2023,GN18,VAR_GREEN_SPACE_SQM,2837287.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2023
+2023,GN18,VAR_HOUSEHOLDS_TOTAL,18060.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2023
+2023,GN18,VAR_PM25_ANNUAL,7.98,validated,"RIVM GCN 2023 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2023,GN18,VAR_POP_PT_ACCESS,37098.5622,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2023"
+2023,GN18,VAR_POP_TOTAL,39291.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2023
+2023,GN18,VAR_URBAN_AREA_SQKM,7.7601,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2023
+2023,GN19,VAR_GREEN_SPACE_SQM,1337591.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2023
+2023,GN19,VAR_HOUSEHOLDS_TOTAL,19080.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2023
+2023,GN19,VAR_PM25_ANNUAL,8.06,validated,"RIVM GCN 2023 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2023,GN19,VAR_POP_PT_ACCESS,34191.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2023"
+2023,GN19,VAR_POP_TOTAL,34191.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2023
+2023,GN19,VAR_URBAN_AREA_SQKM,5.5599,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2023
+2023,GN20,VAR_GREEN_SPACE_SQM,8914300.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2023
+2023,GN20,VAR_HOUSEHOLDS_TOTAL,16715.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2023
+2023,GN20,VAR_PM25_ANNUAL,7.28,validated,"RIVM GCN 2023 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2023,GN20,VAR_POP_PT_ACCESS,31952.839,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2023"
+2023,GN20,VAR_POP_TOTAL,33406.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2023
+2023,GN20,VAR_URBAN_AREA_SQKM,26.699,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2023
+2023,GS25,VAR_GREEN_SPACE_SQM,5031751.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2023
+2023,GS25,VAR_HOUSEHOLDS_TOTAL,10940.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2023
+2023,GS25,VAR_PM25_ANNUAL,7.57,validated,"RIVM GCN 2023 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2023,GS25,VAR_POP_PT_ACCESS,16767.6894,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2023"
+2023,GS25,VAR_POP_TOTAL,23947.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2023
+2023,GS25,VAR_URBAN_AREA_SQKM,23.0595,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2023
+2023,GT21,VAR_GREEN_SPACE_SQM,2141158.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2023
+2023,GT21,VAR_HOUSEHOLDS_TOTAL,2680.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2023
+2023,GT21,VAR_PM25_ANNUAL,7.89,validated,"RIVM GCN 2023 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2023,GT21,VAR_POP_PT_ACCESS,3435.0102,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2023"
+2023,GT21,VAR_POP_TOTAL,3546.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2023
+2023,GT21,VAR_URBAN_AREA_SQKM,4.7613,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2023
+2023,GT22,VAR_GREEN_SPACE_SQM,1208897.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2023
+2023,GT22,VAR_HOUSEHOLDS_TOTAL,14155.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2023
+2023,GT22,VAR_PM25_ANNUAL,8.19,validated,"RIVM GCN 2023 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2023,GT22,VAR_POP_PT_ACCESS,24378.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2023"
+2023,GT22,VAR_POP_TOTAL,24378.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2023
+2023,GT22,VAR_URBAN_AREA_SQKM,2.9552,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2023
+2023,GT23,VAR_GREEN_SPACE_SQM,1637932.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2023
+2023,GT23,VAR_HOUSEHOLDS_TOTAL,15445.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2023
+2023,GT23,VAR_PM25_ANNUAL,8.03,validated,"RIVM GCN 2023 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2023,GT23,VAR_POP_PT_ACCESS,30102.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2023"
+2023,GT23,VAR_POP_TOTAL,30102.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2023
+2023,GT23,VAR_URBAN_AREA_SQKM,3.6745,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2023
+2023,GT24,VAR_GREEN_SPACE_SQM,3263236.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2023
+2023,GT24,VAR_HOUSEHOLDS_TOTAL,16670.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2023
+2023,GT24,VAR_PM25_ANNUAL,7.8,validated,"RIVM GCN 2023 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2023,GT24,VAR_POP_PT_ACCESS,31335.0534,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2023"
+2023,GT24,VAR_POP_TOTAL,32391.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2023
+2023,GT24,VAR_URBAN_AREA_SQKM,6.5067,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2023
+2024,GA01,VAR_GREEN_SPACE_SQM,27704.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2024
+2024,GA01,VAR_HOUSEHOLDS_TOTAL,29600.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2024
+2024,GA01,VAR_PM25_ANNUAL,9.58,validated,"RIVM GCN 2024 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2024,GA01,VAR_POP_PT_ACCESS,44631.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2024"
+2024,GA01,VAR_POP_TOTAL,44631.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2024
+2024,GA01,VAR_URBAN_AREA_SQKM,2.7249,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2024
+2024,GA02,VAR_GREEN_SPACE_SQM,245613.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2024
+2024,GA02,VAR_HOUSEHOLDS_TOTAL,30000.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2024
+2024,GA02,VAR_PM25_ANNUAL,9.35,validated,"RIVM GCN 2024 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2024,GA02,VAR_POP_PT_ACCESS,47102.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2024"
+2024,GA02,VAR_POP_TOTAL,47102.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2024
+2024,GA02,VAR_URBAN_AREA_SQKM,3.5281,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2024
+2024,GE03,VAR_GREEN_SPACE_SQM,904209.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2024
+2024,GE03,VAR_HOUSEHOLDS_TOTAL,24585.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2024
+2024,GE03,VAR_PM25_ANNUAL,9.25,validated,"RIVM GCN 2024 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2024,GE03,VAR_POP_PT_ACCESS,40867.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2024"
+2024,GE03,VAR_POP_TOTAL,40867.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2024
+2024,GE03,VAR_URBAN_AREA_SQKM,4.1651,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2024
+2024,GE04,VAR_GREEN_SPACE_SQM,328908.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2024
+2024,GE04,VAR_HOUSEHOLDS_TOTAL,19905.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2024
+2024,GE04,VAR_PM25_ANNUAL,9.32,validated,"RIVM GCN 2024 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2024,GE04,VAR_POP_PT_ACCESS,36668.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2024"
+2024,GE04,VAR_POP_TOTAL,36668.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2024
+2024,GE04,VAR_URBAN_AREA_SQKM,2.0816,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2024
+2024,GE05,VAR_GREEN_SPACE_SQM,142953.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2024
+2024,GE05,VAR_HOUSEHOLDS_TOTAL,44385.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2024
+2024,GE05,VAR_PM25_ANNUAL,9.77,validated,"RIVM GCN 2024 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2024,GE05,VAR_POP_PT_ACCESS,72839.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2024"
+2024,GE05,VAR_POP_TOTAL,72839.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2024
+2024,GE05,VAR_URBAN_AREA_SQKM,3.0928,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2024
+2024,GF06,VAR_GREEN_SPACE_SQM,3525117.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2024
+2024,GF06,VAR_HOUSEHOLDS_TOTAL,970.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2024
+2024,GF06,VAR_PM25_ANNUAL,8.39,validated,"RIVM GCN 2024 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2024,GF06,VAR_POP_PT_ACCESS,1295.484,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2024"
+2024,GF06,VAR_POP_TOTAL,1335.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2024
+2024,GF06,VAR_URBAN_AREA_SQKM,6.8986,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2024
+2024,GF07,VAR_GREEN_SPACE_SQM,2756073.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2024
+2024,GF07,VAR_HOUSEHOLDS_TOTAL,21460.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2024
+2024,GF07,VAR_PM25_ANNUAL,8.41,validated,"RIVM GCN 2024 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2024,GF07,VAR_POP_PT_ACCESS,46016.191,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2024"
+2024,GF07,VAR_POP_TOTAL,46030.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2024
+2024,GF07,VAR_URBAN_AREA_SQKM,6.5634,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2024
+2024,GF08,VAR_GREEN_SPACE_SQM,2670782.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2024
+2024,GF08,VAR_HOUSEHOLDS_TOTAL,20655.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2024
+2024,GF08,VAR_PM25_ANNUAL,8.29,validated,"RIVM GCN 2024 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2024,GF08,VAR_POP_PT_ACCESS,37952.8188,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2024"
+2024,GF08,VAR_POP_TOTAL,41379.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2024
+2024,GF08,VAR_URBAN_AREA_SQKM,8.1452,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2024
+2024,GF09,VAR_GREEN_SPACE_SQM,2048612.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2024
+2024,GF09,VAR_HOUSEHOLDS_TOTAL,12845.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2024
+2024,GF09,VAR_PM25_ANNUAL,8.5,validated,"RIVM GCN 2024 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2024,GF09,VAR_POP_PT_ACCESS,28705.725,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2024"
+2024,GF09,VAR_POP_TOTAL,29025.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2024
+2024,GF09,VAR_URBAN_AREA_SQKM,5.9288,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2024
+2024,GF10,VAR_GREEN_SPACE_SQM,1819859.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2024
+2024,GF10,VAR_HOUSEHOLDS_TOTAL,25480.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2024
+2024,GF10,VAR_PM25_ANNUAL,8.94,validated,"RIVM GCN 2024 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2024,GF10,VAR_POP_PT_ACCESS,47020.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2024"
+2024,GF10,VAR_POP_TOTAL,47020.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2024
+2024,GF10,VAR_URBAN_AREA_SQKM,5.1844,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2024
+2024,GK11,VAR_GREEN_SPACE_SQM,628955.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2024
+2024,GK11,VAR_HOUSEHOLDS_TOTAL,30010.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2024
+2024,GK11,VAR_PM25_ANNUAL,9.45,validated,"RIVM GCN 2024 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2024,GK11,VAR_POP_PT_ACCESS,54692.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2024"
+2024,GK11,VAR_POP_TOTAL,54692.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2024
+2024,GK11,VAR_URBAN_AREA_SQKM,4.9015,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2024
+2024,GK12,VAR_GREEN_SPACE_SQM,2357519.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2024
+2024,GK12,VAR_HOUSEHOLDS_TOTAL,17030.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2024
+2024,GK12,VAR_PM25_ANNUAL,8.78,validated,"RIVM GCN 2024 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2024,GK12,VAR_POP_PT_ACCESS,29267.429,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2024"
+2024,GK12,VAR_POP_TOTAL,29285.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2024
+2024,GK12,VAR_URBAN_AREA_SQKM,6.7177,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2024
+2024,GK13,VAR_GREEN_SPACE_SQM,485255.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2024
+2024,GK13,VAR_HOUSEHOLDS_TOTAL,39800.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2024
+2024,GK13,VAR_PM25_ANNUAL,9.34,validated,"RIVM GCN 2024 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2024,GK13,VAR_POP_PT_ACCESS,65023.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2024"
+2024,GK13,VAR_POP_TOTAL,65023.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2024
+2024,GK13,VAR_URBAN_AREA_SQKM,3.6915,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2024
+2024,GM14,VAR_GREEN_SPACE_SQM,256681.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2024
+2024,GM14,VAR_HOUSEHOLDS_TOTAL,20520.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2024
+2024,GM14,VAR_PM25_ANNUAL,9.31,validated,"RIVM GCN 2024 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2024,GM14,VAR_POP_PT_ACCESS,35556.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2024"
+2024,GM14,VAR_POP_TOTAL,35556.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2024
+2024,GM14,VAR_URBAN_AREA_SQKM,2.0463,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2024
+2024,GM15,VAR_GREEN_SPACE_SQM,570145.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2024
+2024,GM15,VAR_HOUSEHOLDS_TOTAL,23365.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2024
+2024,GM15,VAR_PM25_ANNUAL,8.88,validated,"RIVM GCN 2024 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2024,GM15,VAR_POP_PT_ACCESS,42611.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2024"
+2024,GM15,VAR_POP_TOTAL,42611.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2024
+2024,GM15,VAR_URBAN_AREA_SQKM,2.8498,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2024
+2024,GM16,VAR_GREEN_SPACE_SQM,2690194.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2024
+2024,GM16,VAR_HOUSEHOLDS_TOTAL,22545.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2024
+2024,GM16,VAR_PM25_ANNUAL,8.75,validated,"RIVM GCN 2024 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2024,GM16,VAR_POP_PT_ACCESS,37827.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2024"
+2024,GM16,VAR_POP_TOTAL,37827.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2024
+2024,GM16,VAR_URBAN_AREA_SQKM,8.0405,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2024
+2024,GM17,VAR_GREEN_SPACE_SQM,1631744.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2024
+2024,GM17,VAR_HOUSEHOLDS_TOTAL,14710.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2024
+2024,GM17,VAR_PM25_ANNUAL,8.13,validated,"RIVM GCN 2024 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2024,GM17,VAR_POP_PT_ACCESS,31521.3484,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2024"
+2024,GM17,VAR_POP_TOTAL,31718.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2024
+2024,GM17,VAR_URBAN_AREA_SQKM,6.148,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2024
+2024,GN18,VAR_GREEN_SPACE_SQM,2851139.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2024
+2024,GN18,VAR_HOUSEHOLDS_TOTAL,18280.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2024
+2024,GN18,VAR_PM25_ANNUAL,8.64,validated,"RIVM GCN 2024 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2024,GN18,VAR_POP_PT_ACCESS,37334.6122,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2024"
+2024,GN18,VAR_POP_TOTAL,39541.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2024
+2024,GN18,VAR_URBAN_AREA_SQKM,7.7577,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2024
+2024,GN19,VAR_GREEN_SPACE_SQM,1358557.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2024
+2024,GN19,VAR_HOUSEHOLDS_TOTAL,19835.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2024
+2024,GN19,VAR_PM25_ANNUAL,8.78,validated,"RIVM GCN 2024 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2024,GN19,VAR_POP_PT_ACCESS,35250.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2024"
+2024,GN19,VAR_POP_TOTAL,35250.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2024
+2024,GN19,VAR_URBAN_AREA_SQKM,5.5639,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2024
+2024,GN20,VAR_GREEN_SPACE_SQM,8849267.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2024
+2024,GN20,VAR_HOUSEHOLDS_TOTAL,17020.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2024
+2024,GN20,VAR_PM25_ANNUAL,7.9,validated,"RIVM GCN 2024 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2024,GN20,VAR_POP_PT_ACCESS,32521.9565,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2024"
+2024,GN20,VAR_POP_TOTAL,34001.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2024
+2024,GN20,VAR_URBAN_AREA_SQKM,26.6414,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2024
+2024,GS25,VAR_GREEN_SPACE_SQM,5083898.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2024
+2024,GS25,VAR_HOUSEHOLDS_TOTAL,11450.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2024
+2024,GS25,VAR_PM25_ANNUAL,8.11,validated,"RIVM GCN 2024 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2024,GS25,VAR_POP_PT_ACCESS,17791.3818,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2024"
+2024,GS25,VAR_POP_TOTAL,25409.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2024
+2024,GS25,VAR_URBAN_AREA_SQKM,22.986,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2024
+2024,GT21,VAR_GREEN_SPACE_SQM,2087494.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2024
+2024,GT21,VAR_HOUSEHOLDS_TOTAL,3005.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2024
+2024,GT21,VAR_PM25_ANNUAL,8.52,validated,"RIVM GCN 2024 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2024,GT21,VAR_POP_PT_ACCESS,3747.9003,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2024"
+2024,GT21,VAR_POP_TOTAL,3869.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2024
+2024,GT21,VAR_URBAN_AREA_SQKM,4.7633,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2024
+2024,GT22,VAR_GREEN_SPACE_SQM,1197584.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2024
+2024,GT22,VAR_HOUSEHOLDS_TOTAL,15245.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2024
+2024,GT22,VAR_PM25_ANNUAL,8.8,validated,"RIVM GCN 2024 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2024,GT22,VAR_POP_PT_ACCESS,25772.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2024"
+2024,GT22,VAR_POP_TOTAL,25772.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2024
+2024,GT22,VAR_URBAN_AREA_SQKM,2.9534,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2024
+2024,GT23,VAR_GREEN_SPACE_SQM,1628628.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2024
+2024,GT23,VAR_HOUSEHOLDS_TOTAL,15505.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2024
+2024,GT23,VAR_PM25_ANNUAL,8.66,validated,"RIVM GCN 2024 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2024,GT23,VAR_POP_PT_ACCESS,30144.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2024"
+2024,GT23,VAR_POP_TOTAL,30144.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2024
+2024,GT23,VAR_URBAN_AREA_SQKM,3.6762,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2024
+2024,GT24,VAR_GREEN_SPACE_SQM,3252590.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2024
+2024,GT24,VAR_HOUSEHOLDS_TOTAL,16750.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2024
+2024,GT24,VAR_PM25_ANNUAL,8.43,validated,"RIVM GCN 2024 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2024,GT24,VAR_POP_PT_ACCESS,31530.4682,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2024"
+2024,GT24,VAR_POP_TOTAL,32593.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2024
+2024,GT24,VAR_URBAN_AREA_SQKM,6.5078,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2024
+2025,GA01,VAR_GREEN_SPACE_SQM,29744.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2025
+2025,GA01,VAR_HOUSEHOLDS_TOTAL,29475.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2025
+2025,GA01,VAR_PM25_ANNUAL,10.43,validated,"RIVM GCN 2025 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2025,GA01,VAR_POP_PT_ACCESS,44246.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2025"
+2025,GA01,VAR_POP_TOTAL,44246.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2025
+2025,GA01,VAR_URBAN_AREA_SQKM,2.7272,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2025
+2025,GA02,VAR_GREEN_SPACE_SQM,244805.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2025
+2025,GA02,VAR_HOUSEHOLDS_TOTAL,29815.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2025
+2025,GA02,VAR_PM25_ANNUAL,10.25,validated,"RIVM GCN 2025 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2025,GA02,VAR_POP_PT_ACCESS,46768.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2025"
+2025,GA02,VAR_POP_TOTAL,46768.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2025
+2025,GA02,VAR_URBAN_AREA_SQKM,3.5283,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2025
+2025,GE03,VAR_GREEN_SPACE_SQM,902298.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2025
+2025,GE03,VAR_HOUSEHOLDS_TOTAL,24870.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2025
+2025,GE03,VAR_PM25_ANNUAL,10.06,validated,"RIVM GCN 2025 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2025,GE03,VAR_POP_PT_ACCESS,41185.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2025"
+2025,GE03,VAR_POP_TOTAL,41185.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2025
+2025,GE03,VAR_URBAN_AREA_SQKM,4.1422,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2025
+2025,GE04,VAR_GREEN_SPACE_SQM,329940.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2025
+2025,GE04,VAR_HOUSEHOLDS_TOTAL,19960.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2025
+2025,GE04,VAR_PM25_ANNUAL,10.17,validated,"RIVM GCN 2025 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2025,GE04,VAR_POP_PT_ACCESS,36124.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2025"
+2025,GE04,VAR_POP_TOTAL,36124.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2025
+2025,GE04,VAR_URBAN_AREA_SQKM,2.0819,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2025
+2025,GE05,VAR_GREEN_SPACE_SQM,142702.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2025
+2025,GE05,VAR_HOUSEHOLDS_TOTAL,44300.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2025
+2025,GE05,VAR_PM25_ANNUAL,10.61,validated,"RIVM GCN 2025 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2025,GE05,VAR_POP_PT_ACCESS,72298.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2025"
+2025,GE05,VAR_POP_TOTAL,72298.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2025
+2025,GE05,VAR_URBAN_AREA_SQKM,3.0931,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2025
+2025,GF06,VAR_GREEN_SPACE_SQM,3516411.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2025
+2025,GF06,VAR_HOUSEHOLDS_TOTAL,1320.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2025
+2025,GF06,VAR_PM25_ANNUAL,9.01,validated,"RIVM GCN 2025 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2025,GF06,VAR_POP_PT_ACCESS,1775.832,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2025"
+2025,GF06,VAR_POP_TOTAL,1830.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2025
+2025,GF06,VAR_URBAN_AREA_SQKM,6.9035,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2025
+2025,GF07,VAR_GREEN_SPACE_SQM,2731060.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2025
+2025,GF07,VAR_HOUSEHOLDS_TOTAL,21280.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2025
+2025,GF07,VAR_PM25_ANNUAL,9.1,validated,"RIVM GCN 2025 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2025,GF07,VAR_POP_PT_ACCESS,45885.2303,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2025"
+2025,GF07,VAR_POP_TOTAL,45899.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2025
+2025,GF07,VAR_URBAN_AREA_SQKM,6.5588,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2025
+2025,GF08,VAR_GREEN_SPACE_SQM,2795215.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2025
+2025,GF08,VAR_HOUSEHOLDS_TOTAL,20850.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2025
+2025,GF08,VAR_PM25_ANNUAL,8.9,validated,"RIVM GCN 2025 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2025,GF08,VAR_POP_PT_ACCESS,38260.0808,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2025"
+2025,GF08,VAR_POP_TOTAL,41714.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2025
+2025,GF08,VAR_URBAN_AREA_SQKM,8.1332,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2025
+2025,GF09,VAR_GREEN_SPACE_SQM,2054925.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2025
+2025,GF09,VAR_HOUSEHOLDS_TOTAL,12865.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2025
+2025,GF09,VAR_PM25_ANNUAL,9.15,validated,"RIVM GCN 2025 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2025,GF09,VAR_POP_PT_ACCESS,28632.539,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2025"
+2025,GF09,VAR_POP_TOTAL,28951.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2025
+2025,GF09,VAR_URBAN_AREA_SQKM,5.9302,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2025
+2025,GF10,VAR_GREEN_SPACE_SQM,1821467.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2025
+2025,GF10,VAR_HOUSEHOLDS_TOTAL,26360.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2025
+2025,GF10,VAR_PM25_ANNUAL,9.76,validated,"RIVM GCN 2025 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2025,GF10,VAR_POP_PT_ACCESS,48068.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2025"
+2025,GF10,VAR_POP_TOTAL,48068.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2025
+2025,GF10,VAR_URBAN_AREA_SQKM,5.1844,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2025
+2025,GK11,VAR_GREEN_SPACE_SQM,631537.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2025
+2025,GK11,VAR_HOUSEHOLDS_TOTAL,29575.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2025
+2025,GK11,VAR_PM25_ANNUAL,10.3,validated,"RIVM GCN 2025 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2025,GK11,VAR_POP_PT_ACCESS,53766.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2025"
+2025,GK11,VAR_POP_TOTAL,53766.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2025
+2025,GK11,VAR_URBAN_AREA_SQKM,4.9013,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2025
+2025,GK12,VAR_GREEN_SPACE_SQM,2359832.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2025
+2025,GK12,VAR_HOUSEHOLDS_TOTAL,16630.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2025
+2025,GK12,VAR_PM25_ANNUAL,9.62,validated,"RIVM GCN 2025 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2025,GK12,VAR_POP_PT_ACCESS,28801.7086,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2025"
+2025,GK12,VAR_POP_TOTAL,28819.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2025
+2025,GK12,VAR_URBAN_AREA_SQKM,6.7176,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2025
+2025,GK13,VAR_GREEN_SPACE_SQM,482839.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2025
+2025,GK13,VAR_HOUSEHOLDS_TOTAL,39585.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2025
+2025,GK13,VAR_PM25_ANNUAL,10.31,validated,"RIVM GCN 2025 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2025,GK13,VAR_POP_PT_ACCESS,64430.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2025"
+2025,GK13,VAR_POP_TOTAL,64430.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2025
+2025,GK13,VAR_URBAN_AREA_SQKM,3.6916,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2025
+2025,GM14,VAR_GREEN_SPACE_SQM,259099.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2025
+2025,GM14,VAR_HOUSEHOLDS_TOTAL,20345.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2025
+2025,GM14,VAR_PM25_ANNUAL,10.31,validated,"RIVM GCN 2025 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2025,GM14,VAR_POP_PT_ACCESS,35131.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2025"
+2025,GM14,VAR_POP_TOTAL,35131.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2025
+2025,GM14,VAR_URBAN_AREA_SQKM,2.0463,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2025
+2025,GM15,VAR_GREEN_SPACE_SQM,578425.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2025
+2025,GM15,VAR_HOUSEHOLDS_TOTAL,23635.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2025
+2025,GM15,VAR_PM25_ANNUAL,9.73,validated,"RIVM GCN 2025 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2025,GM15,VAR_POP_PT_ACCESS,42594.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2025"
+2025,GM15,VAR_POP_TOTAL,42594.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2025
+2025,GM15,VAR_URBAN_AREA_SQKM,2.8499,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2025
+2025,GM16,VAR_GREEN_SPACE_SQM,2676942.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2025
+2025,GM16,VAR_HOUSEHOLDS_TOTAL,22015.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2025
+2025,GM16,VAR_PM25_ANNUAL,9.63,validated,"RIVM GCN 2025 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2025,GM16,VAR_POP_PT_ACCESS,38121.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2025"
+2025,GM16,VAR_POP_TOTAL,38121.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2025
+2025,GM16,VAR_URBAN_AREA_SQKM,8.0389,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2025
+2025,GM17,VAR_GREEN_SPACE_SQM,1631145.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2025
+2025,GM17,VAR_HOUSEHOLDS_TOTAL,15170.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2025
+2025,GM17,VAR_PM25_ANNUAL,8.82,validated,"RIVM GCN 2025 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2025,GM17,VAR_POP_PT_ACCESS,31925.825,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2025"
+2025,GM17,VAR_POP_TOTAL,32125.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2025
+2025,GM17,VAR_URBAN_AREA_SQKM,6.362,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2025
+2025,GN18,VAR_GREEN_SPACE_SQM,2847978.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2025
+2025,GN18,VAR_HOUSEHOLDS_TOTAL,18465.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2025
+2025,GN18,VAR_PM25_ANNUAL,9.31,validated,"RIVM GCN 2025 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2025,GN18,VAR_POP_PT_ACCESS,37629.2026,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2025"
+2025,GN18,VAR_POP_TOTAL,39853.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2025
+2025,GN18,VAR_URBAN_AREA_SQKM,7.7495,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2025
+2025,GN19,VAR_GREEN_SPACE_SQM,1326988.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2025
+2025,GN19,VAR_HOUSEHOLDS_TOTAL,20815.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2025
+2025,GN19,VAR_PM25_ANNUAL,9.6,validated,"RIVM GCN 2025 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2025,GN19,VAR_POP_PT_ACCESS,36641.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2025"
+2025,GN19,VAR_POP_TOTAL,36641.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2025
+2025,GN19,VAR_URBAN_AREA_SQKM,5.5682,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2025
+2025,GN20,VAR_GREEN_SPACE_SQM,8850465.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2025
+2025,GN20,VAR_HOUSEHOLDS_TOTAL,17090.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2025
+2025,GN20,VAR_PM25_ANNUAL,8.49,validated,"RIVM GCN 2025 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2025,GN20,VAR_POP_PT_ACCESS,32581.2595,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2025"
+2025,GN20,VAR_POP_TOTAL,34063.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2025
+2025,GN20,VAR_URBAN_AREA_SQKM,26.6491,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2025
+2025,GS25,VAR_GREEN_SPACE_SQM,5100394.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2025
+2025,GS25,VAR_HOUSEHOLDS_TOTAL,11880.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2025
+2025,GS25,VAR_PM25_ANNUAL,8.77,validated,"RIVM GCN 2025 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2025,GS25,VAR_POP_PT_ACCESS,18712.845,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2025"
+2025,GS25,VAR_POP_TOTAL,26725.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2025
+2025,GS25,VAR_URBAN_AREA_SQKM,22.9724,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2025
+2025,GT21,VAR_GREEN_SPACE_SQM,2079344.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2025
+2025,GT21,VAR_HOUSEHOLDS_TOTAL,3405.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2025
+2025,GT21,VAR_PM25_ANNUAL,9.38,validated,"RIVM GCN 2025 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2025,GT21,VAR_POP_PT_ACCESS,4162.5039,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2025"
+2025,GT21,VAR_POP_TOTAL,4297.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2025
+2025,GT21,VAR_URBAN_AREA_SQKM,4.7635,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2025
+2025,GT22,VAR_GREEN_SPACE_SQM,1182955.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2025
+2025,GT22,VAR_HOUSEHOLDS_TOTAL,15495.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2025
+2025,GT22,VAR_PM25_ANNUAL,9.77,validated,"RIVM GCN 2025 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2025,GT22,VAR_POP_PT_ACCESS,25983.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2025"
+2025,GT22,VAR_POP_TOTAL,25983.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2025
+2025,GT22,VAR_URBAN_AREA_SQKM,2.9526,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2025
+2025,GT23,VAR_GREEN_SPACE_SQM,1628155.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2025
+2025,GT23,VAR_HOUSEHOLDS_TOTAL,15615.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2025
+2025,GT23,VAR_PM25_ANNUAL,9.55,validated,"RIVM GCN 2025 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2025,GT23,VAR_POP_PT_ACCESS,30298.0,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2025"
+2025,GT23,VAR_POP_TOTAL,30298.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2025
+2025,GT23,VAR_URBAN_AREA_SQKM,3.6763,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2025
+2025,GT24,VAR_GREEN_SPACE_SQM,3240593.0,validated,Gemeente Amsterdam — OIS BBGA ORPUBGROEN 2025
+2025,GT24,VAR_HOUSEHOLDS_TOTAL,16720.0,validated,Gemeente Amsterdam — OIS BBGA BEVHUISHOUDENHH 2025
+2025,GT24,VAR_PM25_ANNUAL,9.29,validated,"RIVM GCN 2025 — annual mean PM2.5, 1 km grid; area-weighted mean over the district's land"
+2025,GT24,VAR_POP_PT_ACCESS,31585.61,estimated,"Modelled by the Urban Observatory; close to SDG 11.2.1, not the official method: share of building volume within 500 m of a bus/tram stop or 1,000 m of a metro/rail/ferry stop (OpenStreetMap stops, straight-line distance) × Gemeente Amsterdam OIS BBGA BEVTOTAAL 2025"
+2025,GT24,VAR_POP_TOTAL,32650.0,validated,Gemeente Amsterdam — OIS BBGA BEVTOTAAL 2025
+2025,GT24,VAR_URBAN_AREA_SQKM,6.5079,validated,Gemeente Amsterdam — OIS BBGA ORLAND 2025
