@@ -128,7 +128,7 @@ urban-observatory/
 | `js/core/engine.js` | **محرك المعادلات الآمن** + انتشار الجودة + تقدّم المستهدفات — لا يعرف شيئًا عن الفترات/المناطق |
 | `js/core/sources.js` · `js/ui/provenance.js` | سجل المصادر: لكل قيمة هل نشرتها الجهة أم حسبها المرصد، ومن أي مدخلات، ومتى لا تصح مقارنة سنة بسنة · where each value comes from, published or computed, and which year-on-year changes carry a note |
 | `js/core/data.js` · `i18n.js` | الكتالوج المضغوط وفهرسته · القاموس عربي/إنجليزي و`t()`/`pick()` |
-| `js/ui/dom.js` · `charts.js` | أدوات DOM والنوافذ · رسوم SVG يدوية على ألوان التصميم |
+| `js/ui/dom.js` · `charts.js` | أدوات DOM والنوافذ · ترسم شيفرة المشروع المخططات بصيغة SVG بألوان التصميم من دون مكتبة رسوم بيانية |
 | `js/views/city/*.js` | مساحة المدينة مقسّمة لكل تبويب · city workspace, one module per tab |
 
 **عرض الأحياء: مكان واحد والبيانات بجانبه · District view: one place, the data beside it** (`views/city/map.js`):
@@ -256,7 +256,7 @@ python3 tools/build_app_catalog.py
 | `indicator_knowledge_base/official_indicator_variables.json` | المتغيرات الأساسية المعرّفة |
 | `indicator_knowledge_base/expected_data_owners.json` | الجهات المتوقعة |
 | `indicator_knowledge_base/frameworks.json` | الأطر |
-| `indicator_knowledge_base/completed_formula_extensions.json` | **المعادلات + المتغيرات المُؤلَّفة آليًا للـ231 مؤشر** |
+| `indicator_knowledge_base/completed_formula_extensions.json` | **معادلات وتعريفات متغيرات لـ231 مؤشرًا** |
 | `indicator_knowledge_base/catalog_arabic_translations.json` | الترجمات العربية المتاحة للتعريفات والأوصاف |
 | `data/indicators.json · variables.json · values.csv · values_multi_period.csv · targets.csv` | الـ10 مؤشرات التشغيلية + قيم/مستهدفات البذرة |
 | `formulas/formula_registry.json` | معادلات الـ10 التشغيلية |
@@ -274,9 +274,9 @@ python3 -m unittest discover -s tests
 
 ## 7. كيف أُنتجت المعادلات والترجمات · How the overlays were produced (متقدّم · advanced)
 
-يمثّل الملفان `completed_formula_extensions.json` و`catalog_arabic_translations.json` مدخلات ثابتة للبناء. استُخدمت نماذج لغوية لإعداد مسودات المعادلات والترجمات على دفعات، ثم جُمعت النتائج وفُحصت البنية ورُوجعت طرق محددة مقابل وثائق المنهجية. إنتاج المسودات غير حتمي. البناء العادي يقرأ الملفين المرفقين مباشرة ولا يحتاج إلى نماذج أو مفاتيح وصول.
+أُعدّ ملفّا المعادلات والترجمات مرة واحدة، وهما من مدخلات البناء الثابتة. إعادة إعدادهما لن تعطي النتيجة نفسها، لذلك تُصحَّح المعادلات والترجمات يدويًا كما يلي. لا يحتاج البناء العادي إلى أي خدمة خارجية أو مفتاح API.
 
-**التعديل اليدوي البديل · Manual alternative:** لإضافة/تصحيح معادلة دون وكلاء، حرّر السجل المعني في `completed_formula_extensions.json` (نفس المخطط: `formula_expression`, `required_variables`, `unit`, `evidence`, `confidence`)، وأضف ترجمته في `catalog_arabic_translations.json`، ثم أعد البناء.
+لتصحيح معادلة، حرّر سجلّها في `completed_formula_extensions.json` مع الحفاظ على اتساق الحقول `formula_expression` و`required_variables` و`unit` و`evidence` و`confidence`. حدّث الترجمة في `catalog_arabic_translations.json`، ثم أعد البناء.
 
 ---
 

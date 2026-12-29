@@ -1,6 +1,6 @@
 {
  "generated_at": "2026-06-10T10:46:56Z",
- "note": "Machine-authored formula completions for indexed official indicators. evidence=official_metadata means the formula follows directly from the official name/definition; title_derived means it is a best-effort operationalization pending human review. proxy means the note itself says the official figure is computed another way.",
+ "note": "Formula completions for indexed official indicators. evidence=official_metadata means the formula follows directly from the official name/definition; title_derived means it is a best-effort operationalization pending human review. proxy means the note itself says the official figure is computed another way.",
  "indicators": [
   {
    "indicator_id": "OKB_SDG_INDEX_1_1_1",

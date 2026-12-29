@@ -213,7 +213,7 @@ def build_frameworks():
 
 
 def load_extensions():
-    """Machine-authored completions for indexed indicators (optional overlay)."""
+    """Load optional formulas and variable definitions for indexed indicators."""
     path = ROOT / "indicator_knowledge_base" / "completed_formula_extensions.json"
     if not path.exists():
         return {}, []

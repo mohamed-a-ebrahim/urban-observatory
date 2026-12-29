@@ -1,4 +1,4 @@
-/* Hand-crafted SVG/DOM charts — no external libraries. Styles: css/dataviz.css; API: css/DESIGN.md "Charts API".
+/* This module draws charts directly with SVG and DOM elements, without a chart library. Styles: css/dataviz.css; API: css/DESIGN.md "Charts API".
    scales   : niceTicks() · deltaTone() · deltaBadge()
    parts    : ring() · donut() + legendTable() · gauge() · stackedBar() · hbars() · domainMatrix() · heatTiles() · dotBar()
    time     : sparkline() · lineChart()
