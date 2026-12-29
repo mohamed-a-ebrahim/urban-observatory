@@ -208,7 +208,7 @@ The builder reads local files with Python's standard library. It rewrites `ui/ob
 | `data/values.csv`, `data/values_multi_period.csv`, `data/targets.csv` | Sandbox inputs and targets. The sandbox reads 2026 from `values.csv` and 2025 from `values_multi_period.csv`. |
 | `city_workspaces/amsterdam/` | Agency registry under `organizations/`, district values, boundaries and layers under `spatial/`, plus the source register. |
 
-The formula and translation overlays are durable inputs. Their preparation used language models to draft batches with a shared vocabulary, merge and validate expressions, translate descriptions and review selected methods against metadata. Repeating that drafting process would be nondeterministic. The ordinary build requires no model or API key.
+The formula and translation overlays were prepared once and are durable inputs to the build. Preparing them again would produce different results, so correct them by hand as described below. The ordinary build requires no external service or API key.
 
 To correct a framework expression, check the base record and the matching extension. Keep `formula_expression`, variable definitions and IDs, units, evidence, confidence and notes consistent. Update the translation record and check the generated indicator page. For local formulas, match the indicator's formula ID to the registry and update the local variables as needed. Run the checks above and the browser smoke test after changes. For city creation, the limits of imports and the code needed for another district map, see [the city guide](city.md).
 
