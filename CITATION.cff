@@ -8,7 +8,10 @@ authors:
     orcid: "https://orcid.org/0009-0004-7724-9215"
     email: "support@geovya.com"
 license: MIT
-version: "0.1.0"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25804658"
+    description: "Zenodo concept DOI for all versions of Urban Observatory."
 repository-code: "https://github.com/mohamed-a-ebrahim/urban-observatory"
 url: "https://obs.autos"
 abstract: >-

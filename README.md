@@ -1,6 +1,6 @@
 # Urban Observatory
 
-[Open the live Observatory](https://obs.autos) · [Source code on GitHub](https://github.com/mohamed-a-ebrahim/urban-observatory) · [City guide](docs/city.md) · [Technical guide](docs/technical.md)
+[![DOI: 10.5281/zenodo.25804658](https://zenodo.org/badge/DOI/10.5281/zenodo.25804658.svg)](https://doi.org/10.5281/zenodo.25804658) · [Open the live Observatory](https://obs.autos) · [Source code on GitHub](https://github.com/mohamed-a-ebrahim/urban-observatory) · [City guide](docs/city.md) · [Technical guide](docs/technical.md)
 
 Urban Observatory helps a city turn a list of urban indicators into a data collection plan, a dashboard and a printable report. Choose indicators, see which inputs they share, assign each input to an agency and enter values. The interface supports English and Arabic. Explore Amsterdam as a worked example across 25 districts from 2021 to 2025, or start a city in your own browser.
 
@@ -89,7 +89,7 @@ Read the [contribution guide](CONTRIBUTING.md) for issue reporting and pull requ
 
 ## Cite Urban Observatory
 
-Use the [citation metadata](CITATION.cff) to cite the software. For city figures, also cite the data providers listed on the Sources page.
+To cite Urban Observatory across all versions, use DOI [10.5281/zenodo.25804658](https://doi.org/10.5281/zenodo.25804658). See the [citation metadata](CITATION.cff) for details. For city figures, also cite the data providers listed on the Sources page.
 
 ## License and sources
 
