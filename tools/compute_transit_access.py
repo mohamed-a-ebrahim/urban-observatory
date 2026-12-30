@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+# SPDX-License-Identifier: MIT
+
 """Public-transport access per district, modelled from real stop locations (Amsterdam).
 
 Replaces the earlier *illustrative* VAR_POP_PT_ACCESS estimate (derived from the BBGA

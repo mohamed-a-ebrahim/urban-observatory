@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* Indicator detail: page head (actions: add to a city, show on the map), the formula
    as the hero panel, the definition as body text, the required-variables table,
    a quiet profile list, and "In cities" — the latest value, trend and change in

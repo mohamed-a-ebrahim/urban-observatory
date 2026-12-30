@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* The small marks that say where a figure comes from (core/sources.js decides, these draw).
      originTag(o)       "Published" / "Computed" / "Edited in your browser", the method as its title
      originText(o, ind) the method in a sentence: from what and how

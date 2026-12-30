@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 // The workspace and the origin of its figures: an edit, a quality mark, an export brought back, and
 // a workspace saved by an earlier release.
 import { test, beforeEach } from "node:test";

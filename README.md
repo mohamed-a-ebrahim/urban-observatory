@@ -69,6 +69,8 @@ The [technical guide](docs/technical.md) explains the data model, formula evalua
 
 ## Fork and contribute
 
+Read the [contribution guide](CONTRIBUTING.md) for issue reporting and pull request review. The [Code of Conduct](CODE_OF_CONDUCT.md) applies to all participants.
+
 1. Sign in to GitHub, select **Fork**, choose your account and select **Create fork**. On your fork, select **Code**, copy the HTTPS URL and use your Git client’s clone command to create a local copy. Create a branch for the change. See [GitHub's fork guide](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo).
 2. Edit the source files in the table below. Keep the evidence label and source details with each method. For catalog or seed changes, regenerate the output from the root of your fork.
 
@@ -84,6 +86,10 @@ The [technical guide](docs/technical.md) explains the data model, formula evalua
 | Framework indicator or method | `indicator_knowledge_base/official_indicators.json`, `official_indicator_variables.json` and `completed_formula_extensions.json` in the same folder |
 | Translation | `ui/observatory/js/core/i18n.js` for controls and `indicator_knowledge_base/catalog_arabic_translations.json` for catalog text |
 | Built-in city | [City guide](docs/city.md), the city workspace and `build_seed()` in `tools/build_app_catalog.py` |
+
+## Cite Urban Observatory
+
+Use the [citation metadata](CITATION.cff) to cite the software. For city figures, also cite the data providers listed on the Sources page.
 
 ## License and sources
 

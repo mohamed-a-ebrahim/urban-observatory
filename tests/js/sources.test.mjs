@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 // Where a value comes from: published, computed or edited, and which years do not compare plainly.
 import { test } from "node:test";
 import assert from "node:assert/strict";

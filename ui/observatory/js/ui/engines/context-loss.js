@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* A lost WebGL context (a phone reclaiming GPU memory, a tab left in the background) blanks the
    canvas for good. The scene's render targets — the environment map, the shadow map, the
    composer's buffers — come back empty after a restore, so the canvas is not revived in place:

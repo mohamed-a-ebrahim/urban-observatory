@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+# SPDX-License-Identifier: MIT
+
 """Integrity tests for the Observatory app catalog (ui/observatory/data/).
 
 Run tools/build_app_catalog.py first; these tests validate its output so the

@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+# SPDX-License-Identifier: MIT
+
 """Fetch Amsterdam's 25 districts ("gebieden") + their official statistics.
 
 Sources (open data, no key):

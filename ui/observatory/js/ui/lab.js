@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* The Observatory is an independent project: one line that says so and leads to the other
    experiments at GeoVya Lab, in the language and theme on screen (the hub reads ?lang= and ?theme=).
    Built at render time: the shell and the views are rebuilt when either changes. */

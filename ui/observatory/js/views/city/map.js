@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* City workspace — district view (the demo's showpiece).
 
    ONE place, and the data beside it. The stage is the real city (the simulation, or the

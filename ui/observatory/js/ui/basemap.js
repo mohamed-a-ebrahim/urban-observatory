@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* Cinematic basemap styles on OpenFreeMap vector tiles (OpenMapTiles schema).
    Free, no API key, no usage cap. No basemap labels on purpose — the data layers
    and our own (Arabic-capable) HTML labels carry the story.

@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* Sources and license: for each Amsterdam value whether the provider published it or the
    Observatory computed it, from what and how; for each input the provider, dataset, the
    provider's code, address, retrieval date and license; which years do not compare plainly;

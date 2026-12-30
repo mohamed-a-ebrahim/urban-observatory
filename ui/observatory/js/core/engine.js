@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* Safe JSON formula DSL evaluator — JS port of prototype/formula_runner.py rules.
    Ops: value, add, subtract, multiply, divide, round, completeness_pct.
    Missing values are NEVER treated as zero: any missing operand (except inside

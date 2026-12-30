@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* Baked basemap for the "simulation" view (the realistic city twin) — an albedo texture of the
    land around (and under) the city, draped on the twin's ground plane so the detailed city does
    not sit on an empty plain.

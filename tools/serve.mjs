@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 // Local static server for the observatory app (ui/observatory), no caching.
 // Python's http.server drops connections while the 3D engine loads its ~60 modules in
 // parallel; this one does not.   node tools/serve.mjs [port]   (default 8780)

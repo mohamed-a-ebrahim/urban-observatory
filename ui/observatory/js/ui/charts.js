@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* This module draws charts directly with SVG and DOM elements, without a chart library. Styles: css/dataviz.css; API: css/DESIGN.md "Charts API".
    scales   : niceTicks() · deltaTone() · deltaBadge()
    parts    : ring() · donut() + legendTable() · gauge() · stackedBar() · hbars() · domainMatrix() · heatTiles() · dotBar()

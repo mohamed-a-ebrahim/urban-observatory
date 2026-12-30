@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* Workspace state: cities, programs, agencies, assignments, values.
    Persisted in localStorage; first run seeds from data/seed_workspace.json.
    File-first compatible: every city can be exported/imported as JSON.

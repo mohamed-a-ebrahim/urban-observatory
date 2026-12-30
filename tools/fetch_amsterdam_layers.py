@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+# SPDX-License-Identifier: MIT
+
 """Real-city detail layers for the 3D model's "lenses" (Amsterdam).
 
 Source: OpenFreeMap vector tiles (OpenMapTiles schema, © OpenStreetMap contributors),

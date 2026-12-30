@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* Unit tests for the pure scale helpers in js/ui/charts.js (no DOM needed).
    Run: node --test tests/js/ */
 

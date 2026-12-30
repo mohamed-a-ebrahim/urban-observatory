@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* City workspace — dashboard (sub-views: overview / results / trends / agencies / quality).
    `c` is a cityView(): the city plus the selected period/area slice
    (c.values, c.assignments, c.scope). Edits are scoped with c.scope.

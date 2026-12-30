@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* What the three.js engines share: the lon/lat → scene projection, polygon helpers, the
    colour ramp, the easing curve, and one loader for the city's layer files.
 

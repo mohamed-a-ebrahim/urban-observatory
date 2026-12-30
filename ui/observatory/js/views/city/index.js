@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* City workspace shell: the city masthead (stage register: a still of the city, its name,
    the period switcher, three hero numbers, the readiness line, actions) + workspace tabs.
    Period / area / dashboard sub-tab come from the URL query, so every screen is

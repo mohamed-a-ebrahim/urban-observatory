@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+# SPDX-License-Identifier: MIT
+
 """Build the unified catalog + seed workspace for the Observatory app (ui/observatory).
 
 Merges:

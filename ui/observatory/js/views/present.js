@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* Guided presentation — the story (views/story.js) played full screen and on its own.
    #/present/<cityId>. Same chapters as the home page's scroll story: the 3D stage runs
    chrome-less underneath; a caption card walks through them, each chapter driving the

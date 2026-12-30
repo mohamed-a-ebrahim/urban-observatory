@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* Cities list (stage cards) + the create-city and import-city modals. */
 
 import { t, pick, getLang } from "../core/i18n.js";

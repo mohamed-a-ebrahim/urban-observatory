@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* Catalog loading + lookup helpers. The catalog is immutable reference data
    compiled by tools/build_app_catalog.py. */
 

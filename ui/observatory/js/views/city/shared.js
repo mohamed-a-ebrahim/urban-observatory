@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* Constants + helpers shared by the city workspace tabs. */
 
 export const REQUEST_STATUSES = ["not_started", "requested", "received", "validated", "approved"];

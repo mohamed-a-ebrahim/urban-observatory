@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* Small DOM helpers + shared UI components.
    Sections: h/fill/esc · theme · status colours · chips & code tags · numbers & bidi
    (num, fmtRange, fmtFrac) · page head · KPI · empty state · overflow menu · modal · toast · icons.

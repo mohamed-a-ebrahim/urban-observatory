@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* Indicator catalog — a directory built for fast scanning: a page head with the
    library's numbers, a sticky search toolbar, a one-line domain scroller (top domains
    + "More" menu), a status filter next to the count, and compact rows whose code tag

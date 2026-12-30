@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 // Browser smoke test: serves ui/observatory, opens it in headless Chrome and checks that the
 // pages a visitor lands on come up without a script error. No dependencies: Chrome is driven
 // over the DevTools protocol (node ≥ 22 has a global WebSocket).

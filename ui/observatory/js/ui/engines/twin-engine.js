@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* "Simulation" engine — the city as a realistic twin in three.js.
 
    Every real building (OpenStreetMap footprints + heights), the street network with

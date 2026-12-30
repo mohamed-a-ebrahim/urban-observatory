@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* City workspace — observatory report: a print-ready A4 document generated from the
    same slice the dashboard uses (period/area from the URL). Paper-white in both
    themes; window.print() turns it into a PDF.

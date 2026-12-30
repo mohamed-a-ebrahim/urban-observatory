@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* Time series over a city's reporting periods — pure, engine-backed.
    seriesFor(city, indicator, areaId) → [{ period, value, quality, status }]
    change(points) → { from, to, abs, pct } between the first and last computed points. */

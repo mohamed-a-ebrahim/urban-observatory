@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+# SPDX-License-Identifier: MIT
+
 """Package the Observatory app (ui/observatory) as a deployable static site.
 
 Replaces hand-copying ui/observatory into a deploy folder. Copies everything the

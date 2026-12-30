@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* Hash router. Screen state that matters for sharing lives in the URL:
      #/city/<id>/<tab>?period=2023&area=centrum&sub=results
    so any view can be linked, bookmarked, or opened straight into a report.

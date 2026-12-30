@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* Home — the story, read on scroll.
    One sticky 3D stage fills the screen; the chapters (views/story.js — the same ones
    the presentation plays) scroll over it, and each chapter that reaches the middle of

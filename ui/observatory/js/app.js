@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* App bootstrap: persistent shell, hash router, view mounting.
 
    Shell: a sidebar on desktop; at ≤980px a slim top bar (brand + ⋯) and a bottom tab bar.

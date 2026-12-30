@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* "Living model" engine — the city as an architectural model in three.js.
 
    Land-only district blocks (canals and the IJ already cut out) stand on a plinth

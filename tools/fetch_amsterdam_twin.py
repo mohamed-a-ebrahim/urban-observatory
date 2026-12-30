@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+# SPDX-License-Identifier: MIT
+
 """Ground layers for the "simulation" view (the realistic city twin) — Amsterdam.
 
 Reads the same OpenFreeMap z14 tiles as tools/fetch_amsterdam_layers.py (© OpenStreetMap

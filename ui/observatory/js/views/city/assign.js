@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* City workspace — agencies, smart auto-assign, request matrix.
    `c` is a cityView(): the city plus the selected period/area slice
    (c.values, c.assignments, c.scope). Edits are scoped with c.scope.

@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* Value ramps for district maps (shared by the map tab, the report and the landing scene).
    Three semantics, so the colour never implies a judgement the indicator does not carry:
    - "good":    more is better (indigo → aqua → pale lime)

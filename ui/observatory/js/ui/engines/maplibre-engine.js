@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* Real-map engine — MapLibre GL (globe → city) for the district view.
 
    Same contract as the model engine (see model-engine.js). Fixes the "flash" and the

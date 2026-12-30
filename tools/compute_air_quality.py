@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+# SPDX-License-Identifier: MIT
+
 """Annual PM2.5 per district, from RIVM's official concentration maps (Amsterdam).
 
 Replaces the BBGA PM2.5 figure (DCONPM25: 2023 only, one value per borough) with one

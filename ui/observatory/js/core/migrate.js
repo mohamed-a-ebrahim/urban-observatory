@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* Workspace schema migrations. Pure functions (no DOM, no storage) so they run
    in node tests too.
 

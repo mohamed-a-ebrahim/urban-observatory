@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+# SPDX-License-Identifier: MIT
+
 """Road traffic deaths in Amsterdam per year, from Statistics Netherlands (CBS).
 
 CBS counts everyone who died within 30 days of a road accident that happened inside the

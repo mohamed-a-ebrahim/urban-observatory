@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* The story — one definition of the city's chapters, told three ways:
      - the home page reads it on scroll (views/overview.js),
      - the presentation plays it full screen (views/present.js),

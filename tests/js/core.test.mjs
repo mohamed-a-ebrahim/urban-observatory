@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* Unit tests for the app's pure core modules (no DOM).
    Run: node --test tests/js/ */
 

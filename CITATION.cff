@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use Urban Observatory, please cite the software using these details."
+title: "Urban Observatory"
+type: software
+authors:
+  - given-names: "Mohamed Abdelrahman"
+    family-names: "Ebrahim"
+    orcid: "https://orcid.org/0009-0004-7724-9215"
+    email: "support@geovya.com"
+license: MIT
+version: "0.1.0"
+repository-code: "https://github.com/mohamed-a-ebrahim/urban-observatory"
+url: "https://obs.autos"
+abstract: >-
+  Urban Observatory helps cities select indicators, assign data collection
+  to agencies, map district results and prepare reports in Arabic and English.
+  It includes a worked example for Amsterdam from 2021 to 2025.

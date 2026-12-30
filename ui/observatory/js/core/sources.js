@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* Where a value comes from: which provider, under which license, and whether the provider
    published the figure or the Observatory computed it. The registry (data/sources.json) is
    shipped data, built from city_workspaces/amsterdam/sources.json, and never lives in the

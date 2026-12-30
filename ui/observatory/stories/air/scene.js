@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* One city, three rulebooks.
    Amsterdam's annual PM2.5 by district (RIVM GCN, 1 km modelled grid, 2021–2025, from the platform's
    own dataset) rises as solid blocks on an honest zero-based scale; then one sheet of light descends

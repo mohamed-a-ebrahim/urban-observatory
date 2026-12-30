@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* The overview beside the stage — two readings of the same districts, in one glass panel.
 
    «الخريطة» (map): the city seen from straight above, on the baked land around it (the same

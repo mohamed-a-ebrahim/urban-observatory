@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* Compare — 2 to 4 places side by side on the same indicators. A place is a whole
    city ("amsterdam") or one of its districts ("amsterdam:GA01"); each uses its own
    latest reporting period. Selection lives in the URL: #/compare?p=amsterdam:GA01,amsterdam

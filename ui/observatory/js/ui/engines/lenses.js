@@ -1,3 +1,6 @@
+/* SPDX-FileCopyrightText: 2026 Mohamed Abdelrahman Ebrahim
+   SPDX-License-Identifier: MIT */
+
 /* Model "lenses": real-city detail that explains the number on screen.
    Each indicator brings its own layer onto the model (data from OpenStreetMap via
    OpenFreeMap tiles, prepared by tools/fetch_amsterdam_layers.py):
