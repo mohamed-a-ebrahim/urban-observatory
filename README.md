@@ -1,6 +1,6 @@
 # Urban Observatory
 
-[Open the live Observatory](https://obs.autos) · [Source code on GitHub](https://github.com/mohamed-a-ebrahim/urban-observatory) · [City guide](docs/city.md) · [Technical guide](docs/technical.md) · [التوثيق العربي](DOCUMENTATION.md)
+[Open the live Observatory](https://obs.autos) · [Source code on GitHub](https://github.com/mohamed-a-ebrahim/urban-observatory) · [City guide](docs/city.md) · [Technical guide](docs/technical.md)
 
 Urban Observatory helps a city turn a list of urban indicators into a data collection plan, a dashboard and a printable report. Choose indicators, see which inputs they share, assign each input to an agency and enter values. The interface supports English and Arabic. Explore Amsterdam as a worked example across 25 districts from 2021 to 2025, or start a city in your own browser.
 
@@ -65,7 +65,7 @@ Open **Cities → New city** and enter both names and a reporting period. In **I
 | [city_workspaces/amsterdam/](city_workspaces/amsterdam/) | Agency registry, sources, observations, boundaries and scene layers |
 | [tools/](tools/) and [tests/](tests/) | Local server, catalog builder, source preparation, packager and checks |
 
-The [technical guide](docs/technical.md) explains the data model, formula evaluator, maps, source attribution and build process. [Arabic documentation](DOCUMENTATION.md) is also available.
+The [technical guide](docs/technical.md) explains the data model, formula evaluator, maps, source attribution and build process.
 
 ## Fork and contribute
 

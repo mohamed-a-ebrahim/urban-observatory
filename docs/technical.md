@@ -1,6 +1,6 @@
 # How Urban Observatory works
 
-[Setup and contribution guide](../README.md) · [Arabic documentation](../DOCUMENTATION.md) · [Use your own city](city.md)
+[Setup and contribution guide](../README.md) · [Use your own city](city.md)
 
 Urban Observatory is a bilingual, browser-based application for turning a program of indicators into data requests, values, results and reports. A city chooses its indicators from the catalog. The application collects their shared inputs, tracks assignments to agencies and recalculates results locally as values change.
 
